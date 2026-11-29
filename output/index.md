@@ -1,6 +1,6 @@
 # Curación de contenidos
 
-_Actualizado: 2026-11-28 15:55 UTC_
+_Actualizado: 2026-11-29 15:57 UTC_
 
 ## Selección priorizada
 
