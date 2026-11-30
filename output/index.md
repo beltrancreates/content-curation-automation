@@ -1,10 +1,114 @@
 # Curación de contenidos
 
-_Actualizado: 2026-11-29 15:57 UTC_
+_Actualizado: 2026-11-30 19:53 UTC_
 
 ## Selección priorizada
 
-### 1. How cutting-edge prosthetics can help probe the human mind
+### 1. AI learns from us. How can we learn from AI?
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Mon, 30 Nov 2026 10:00:00 +0000
+- **Score:** 6.4
+- **Razones:** keyword_hits:ai, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/
+
+“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores&#8230;
+
+---
+
+### 2. Greater Zurich: A frontier lab for physical AI
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Mon, 30 Nov 2026 13:00:00 +0000
+- **Score:** 6.4
+- **Razones:** keyword_hits:ai, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/
+
+Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without&#8230;
+
+---
+
+### 3. The Download: AI’s prediction revolution and Starlink’s Iran controversy
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Mon, 30 Nov 2026 13:10:00 +0000
+- **Score:** 6.4
+- **Razones:** keyword_hits:ai, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/
+
+This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI learns from us. How can we learn from AI? In this excerpt from their new book, The Prediction Revolution: AI and the Future of Science, out December 3, AI reporter&#8230;
+
+---
+
+### 4. Here’s what you need to know about AI’s potential threat to encryption
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Mon, 30 Nov 2026 16:40:30 +0000
+- **Score:** 6.4
+- **Razones:** keyword_hits:ai, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/
+
+MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have&#8230;
+
+---
+
+### 5. AI has helped crack the No. 1 problem in math. What now?
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Mon, 30 Nov 2026 18:19:07 +0000
+- **Score:** 6.4
+- **Razones:** keyword_hits:ai, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/
+
+This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in&#8230;
+
+---
+
+### 6. Smart Biz iT builds a cyber coach for small businesses with dots
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Mon, 30 Nov 2026 00:00:00 GMT
+- **Score:** 11.7
+- **Razones:** keyword_hits:modelo,model, preferred_domain, authority:9, recent:0d
+- **Enlace:** https://openai.com/business/customer-stories/smart-biz-it-dots
+
+Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.
+
+---
+
+### 7. Netomi unlocks the agentic web for the enterprise
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Mon, 30 Nov 2026 08:00:00 GMT
+- **Score:** 13.7
+- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:0d
+- **Enlace:** https://openai.com/business/customer-stories/netomi-2026
+
+Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.
+
+---
+
+### 8. People must remain in control of the future
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Mon, 30 Nov 2026 00:00:00 GMT
+- **Score:** 15.7
+- **Razones:** keyword_hits:ai,modelo,model,safety, preferred_domain, authority:9, recent:0d
+- **Enlace:** https://openai.com/index/people-must-remain-in-control-of-the-future
+
+OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.
+
+---
+
+### 9. How cutting-edge prosthetics can help probe the human mind
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -17,7 +121,7 @@ Over the last few weeks, I’ve been talking to Alexander (Avi) Davidson. There 
 
 ---
 
-### 2. Our 2027 Innovators Under 35 competition is now open
+### 10. Our 2027 Innovators Under 35 competition is now open
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -30,7 +134,7 @@ Every year, the editors at MIT Technology Review select 35 of the world’s top 
 
 ---
 
-### 3. The Download: Innovators Under 35 nominations are open, and a bionic window into the mind
+### 11. The Download: Innovators Under 35 nominations are open, and a bionic window into the mind
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -43,7 +147,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 4. The Download: Better bionic hands and AI’s natural-gas boom
+### 12. The Download: Better bionic hands and AI’s natural-gas boom
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -56,7 +160,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 5. AI is straining America’s open records systems
+### 13. AI is straining America’s open records systems
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -69,7 +173,7 @@ In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted 
 
 ---
 
-### 6. The Download: AI swamping open records, and firefighting for permafrost
+### 14. The Download: AI swamping open records, and firefighting for permafrost
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -82,7 +186,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 7. How data centers are driving a US natural-gas boom
+### 15. How data centers are driving a US natural-gas boom
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -95,7 +199,7 @@ In May 2025, my colleague David Rotman wrote a feature story describing how AI c
 
 ---
 
-### 8. How iFood scales coding agents across 15,000 repositories
+### 16. How iFood scales coding agents across 15,000 repositories
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -108,7 +212,7 @@ In May 2025, my colleague David Rotman wrote a feature story describing how AI c
 
 ---
 
-### 9. Searching for distant planets with Astra
+### 17. Searching for distant planets with Astra
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -121,7 +225,7 @@ See how two amateur astronomers used Codex and Astra to find potential exoplanet
 
 ---
 
-### 10. GPT-6 models demonstrate intrinsic protein-design capabilities
+### 18. GPT-6 models demonstrate intrinsic protein-design capabilities
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -134,7 +238,7 @@ GPT-6 models design protein structures and sequences using reasoning and code. L
 
 ---
 
-### 11. Clay helps sales teams win with Codex and ChatGPT
+### 19. Clay helps sales teams win with Codex and ChatGPT
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -147,7 +251,7 @@ ChatGPT and Codex integrations help Clay’s users research deals and turn data 
 
 ---
 
-### 12. How Intentful uses dots to make more time for growth
+### 20. How Intentful uses dots to make more time for growth
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -157,109 +261,5 @@ ChatGPT and Codex integrations help Clay’s users research deals and turn data 
 - **Enlace:** https://openai.com/business/customer-stories/intentful-dots
 
 Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.
-
----
-
-### 13. Data centers are getting their own natural gas power plants
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Tue, 24 Nov 2026 11:00:00 +0000
-- **Score:** 6.4
-- **Razones:** keyword_hits:ai, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/
-
-One of the biggest roadblocks to starting up a data center is getting approval to connect to the electric grid—a wait that could last as long as a decade. Some developers aren’t willing to wait and are instead opting to build their own off-grid, or behind-the-meter, gas power plants to fuel the AI boom.&#160;&#160; xAI’s&#8230;
-
----
-
-### 14. The Download: AI’s gas power boom and a consciousness reality check
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Tue, 24 Nov 2026 13:10:00 +0000
-- **Score:** 6.4
-- **Razones:** keyword_hits:ai, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/11/24/1149669/the-download-data-centers-gas-ai-consciousness/
-
-This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Data centers are getting their own natural gas power plants One of the biggest obstacles to building a data center is getting approval to connect to the grid, a wait that&#8230;
-
----
-
-### 15. Raising the stakes for enterprise networks with AI modernization
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Tue, 24 Nov 2026 15:15:16 +0000
-- **Score:** 8.4
-- **Razones:** keyword_hits:artificial intelligence,ai, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/11/24/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/
-
-Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As&#8230;
-
----
-
-### 16. Richpanel helps companies automate 50% of support in 30 days
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Mon, 23 Nov 2026 08:00:00 GMT
-- **Score:** 13.7
-- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:1d
-- **Enlace:** https://openai.com/business/customer-stories/richpanel-ai-customer-support
-
-Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.
-
----
-
-### 17. Connected intelligence for in-house legal
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Mon, 23 Nov 2026 08:00:00 GMT
-- **Score:** 13.7
-- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:1d
-- **Enlace:** https://openai.com/business/learn/connected-intelligence-for-in-house-legal
-
-Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.
-
----
-
-### 18. OpenAI and Cisco introduce Shirudo
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Mon, 23 Nov 2026 21:20:00 GMT
-- **Score:** 13.7
-- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:0d
-- **Enlace:** https://openai.com/index/introducing-shirudo
-
-OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.
-
----
-
-### 19. Why using rocks for carbon removal could eventually reduce crop growth
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Mon, 23 Nov 2026 11:00:00 +0000
-- **Score:** 8.4
-- **Razones:** keyword_hits:ai,model, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/11/23/1149392/why-using-rocks-for-carbon-removal-could-eventually-reduce-crop-growth/
-
-Tech companies are investing a lot of hope and money in rocks. Google, Microsoft, and others have committed hundreds of millions of dollars to get startups to spread crushed basalt, olivine, or other alkaline materials across farms, in an effort to capture carbon from the air and lock it away. A number of influential models&#8230;
-
----
-
-### 20. The Download: AI’s judgment problem and carbon removal’s crop threat
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Mon, 23 Nov 2026 13:10:00 +0000
-- **Score:** 8.4
-- **Razones:** keyword_hits:ai,model, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/11/23/1149548/the-download-ai-judgment-problem-carbon-removal-crop-threat/
-
-This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The most misunderstood graph in AI just got a major update A new report from the AI evaluation nonprofit METR finds that some capabilities are improving exponentially—but models aren’t as good&#8230;
 
 ---
