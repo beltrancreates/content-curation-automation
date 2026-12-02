@@ -1,10 +1,75 @@
 # Curación de contenidos
 
-_Actualizado: 2026-11-30 19:53 UTC_
+_Actualizado: 2026-12-02 03:51 UTC_
 
 ## Selección priorizada
 
-### 1. AI learns from us. How can we learn from AI?
+### 1. Securing the enterprise with AI detection and response
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Tue, 01 Dec 2026 13:00:00 +0000
+- **Score:** 6.4
+- **Razones:** keyword_hits:ai, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/
+
+A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed&#8230;
+
+---
+
+### 2. The Download: AI’s impacts on cryptography and medicine
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Tue, 01 Dec 2026 13:10:00 +0000
+- **Score:** 6.4
+- **Razones:** keyword_hits:ai, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/
+
+This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with potential implications for algorithms that secure data against quantum&#8230;
+
+---
+
+### 3. Building the next cognitive network
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Tue, 01 Dec 2026 15:00:00 +0000
+- **Score:** 6.4
+- **Razones:** keyword_hits:ai, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/
+
+For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.&#8230;
+
+---
+
+### 4. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Tue, 01 Dec 2026 10:25:16 +0000
+- **Score:** 8.4
+- **Razones:** keyword_hits:ai,research, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/
+
+Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who&#8230;
+
+---
+
+### 5. OpenAI and AWS expand partnership at re:Invent
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Tue, 01 Dec 2026 16:30:00 GMT
+- **Score:** 13.7
+- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:0d
+- **Enlace:** https://openai.com/index/openai-aws-reinvent-2026
+
+OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.
+
+---
+
+### 6. AI learns from us. How can we learn from AI?
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -17,7 +82,7 @@ _Actualizado: 2026-11-30 19:53 UTC_
 
 ---
 
-### 2. Greater Zurich: A frontier lab for physical AI
+### 7. Greater Zurich: A frontier lab for physical AI
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -30,7 +95,7 @@ Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed r
 
 ---
 
-### 3. The Download: AI’s prediction revolution and Starlink’s Iran controversy
+### 8. The Download: AI’s prediction revolution and Starlink’s Iran controversy
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -43,7 +108,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 4. Here’s what you need to know about AI’s potential threat to encryption
+### 9. Here’s what you need to know about AI’s potential threat to encryption
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -56,7 +121,7 @@ MIT Technology Review Explains: Let our writers untangle the complex, messy wo
 
 ---
 
-### 5. AI has helped crack the No. 1 problem in math. What now?
+### 10. AI has helped crack the No. 1 problem in math. What now?
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -69,7 +134,7 @@ This story originally appeared in The Algorithm, our weekly newsletter on AI. To
 
 ---
 
-### 6. Smart Biz iT builds a cyber coach for small businesses with dots
+### 11. Smart Biz iT builds a cyber coach for small businesses with dots
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -82,7 +147,7 @@ Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issu
 
 ---
 
-### 7. Netomi unlocks the agentic web for the enterprise
+### 12. Netomi unlocks the agentic web for the enterprise
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -95,7 +160,7 @@ Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligen
 
 ---
 
-### 8. People must remain in control of the future
+### 13. People must remain in control of the future
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -108,7 +173,7 @@ OpenAI proposes a starting point for shared AI safety standards to help ensure p
 
 ---
 
-### 9. How cutting-edge prosthetics can help probe the human mind
+### 14. How cutting-edge prosthetics can help probe the human mind
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -121,7 +186,7 @@ Over the last few weeks, I’ve been talking to Alexander (Avi) Davidson. There 
 
 ---
 
-### 10. Our 2027 Innovators Under 35 competition is now open
+### 15. Our 2027 Innovators Under 35 competition is now open
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -134,7 +199,7 @@ Every year, the editors at MIT Technology Review select 35 of the world’s top 
 
 ---
 
-### 11. The Download: Innovators Under 35 nominations are open, and a bionic window into the mind
+### 16. The Download: Innovators Under 35 nominations are open, and a bionic window into the mind
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -147,7 +212,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 12. The Download: Better bionic hands and AI’s natural-gas boom
+### 17. The Download: Better bionic hands and AI’s natural-gas boom
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -160,7 +225,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 13. AI is straining America’s open records systems
+### 18. AI is straining America’s open records systems
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -173,7 +238,7 @@ In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted 
 
 ---
 
-### 14. The Download: AI swamping open records, and firefighting for permafrost
+### 19. The Download: AI swamping open records, and firefighting for permafrost
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -186,7 +251,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 15. How data centers are driving a US natural-gas boom
+### 20. How data centers are driving a US natural-gas boom
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -196,70 +261,5 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 - **Enlace:** https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/
 
 In May 2025, my colleague David Rotman wrote a feature story describing how AI could keep us dependent on natural gas. Just 18 months later, I’ve lost count of how many times he’s already been proved right. Sure, it’s technically possible to meet the world’s rising electricity demand with other power sources, including renewables like&#8230;
-
----
-
-### 16. How iFood scales coding agents across 15,000 repositories
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Tue, 24 Nov 2026 00:00:00 GMT
-- **Score:** 11.7
-- **Razones:** keyword_hits:modelo,model, preferred_domain, authority:9, recent:1d
-- **Enlace:** https://openai.com/business/customer-stories/ifood
-
-
-
----
-
-### 17. Searching for distant planets with Astra
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Tue, 24 Nov 2026 11:00:00 GMT
-- **Score:** 11.7
-- **Razones:** keyword_hits:modelo,model, preferred_domain, authority:9, recent:1d
-- **Enlace:** https://openai.com/index/searching-for-distant-planets-with-astra
-
-See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.
-
----
-
-### 18. GPT-6 models demonstrate intrinsic protein-design capabilities
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Tue, 24 Nov 2026 13:00:00 GMT
-- **Score:** 11.7
-- **Razones:** keyword_hits:modelo,model, preferred_domain, authority:9, recent:1d
-- **Enlace:** https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities
-
-GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.
-
----
-
-### 19. Clay helps sales teams win with Codex and ChatGPT
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Tue, 24 Nov 2026 00:00:00 GMT
-- **Score:** 13.7
-- **Razones:** keyword_hits:modelo,model,research, preferred_domain, authority:9, recent:1d
-- **Enlace:** https://openai.com/business/customer-stories/clay-plugins-openai
-
-ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.
-
----
-
-### 20. How Intentful uses dots to make more time for growth
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Tue, 24 Nov 2026 00:00:00 GMT
-- **Score:** 13.7
-- **Razones:** keyword_hits:modelo,model,research, preferred_domain, authority:9, recent:1d
-- **Enlace:** https://openai.com/business/customer-stories/intentful-dots
-
-Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.
 
 ---
