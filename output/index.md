@@ -1,10 +1,127 @@
 # Curación de contenidos
 
-_Actualizado: 2026-12-02 03:51 UTC_
+_Actualizado: 2026-12-03 08:34 UTC_
 
 ## Selección priorizada
 
-### 1. Securing the enterprise with AI detection and response
+### 1. Roundtables: What’s Working, What’s Changing, What’s Next in 2027
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Wed, 02 Dec 2026 10:00:00 +0000
+- **Score:** 6.4
+- **Razones:** keyword_hits:ai, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/
+
+Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Huckins as they dissect what happened and look&#8230;
+
+---
+
+### 2. The Download: Nvidia’s chip smuggling admission and the noise hurting animals
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Wed, 02 Dec 2026 13:10:00 +0000
+- **Score:** 6.4
+- **Razones:** keyword_hits:ai, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/
+
+This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia&#8217;s chips were being diverted to China, Jensen Huang yesterday acknowledged for the first time that&#8230;
+
+---
+
+### 3. How Leave a Nest’s CIO caught an outdated slide with his dot
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Wed, 02 Dec 2026 20:00:00 GMT
+- **Score:** 11.7
+- **Razones:** keyword_hits:modelo,model, preferred_domain, authority:9, recent:0d
+- **Enlace:** https://openai.com/business/customer-stories/leave-a-nest
+
+The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.
+
+---
+
+### 4. Bringing dots to more people in ChatGPT
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Wed, 02 Dec 2026 00:00:00 GMT
+- **Score:** 13.7
+- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:1d
+- **Enlace:** https://openai.com/index/bringing-dots-to-more-people-in-chatgpt
+
+Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.
+
+---
+
+### 5. Momentic builds software tests that adapt as products change
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Wed, 02 Dec 2026 00:00:00 GMT
+- **Score:** 13.7
+- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:1d
+- **Enlace:** https://openai.com/business/customer-stories/momentic
+
+Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.
+
+---
+
+### 6. How GoDaddy brings OpenAI Daybreak into everyday security work
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Wed, 02 Dec 2026 00:00:00 GMT
+- **Score:** 13.7
+- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:1d
+- **Enlace:** https://openai.com/business/customer-stories/godaddy
+
+GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.
+
+---
+
+### 7. OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Wed, 02 Dec 2026 01:05:00 GMT
+- **Score:** 13.7
+- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:1d
+- **Enlace:** https://openai.com/index/expanding-our-salesforce-partnership
+
+OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.
+
+---
+
+### 8. Joint statement on transition to post-quantum cryptography
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Wed, 02 Dec 2026 08:00:00 GMT
+- **Score:** 13.7
+- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:1d
+- **Enlace:** https://openai.com/index/joint-statement-post-quantum-cryptography
+
+Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.
+
+---
+
+### 9. The demand for frontier intelligence
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Wed, 02 Dec 2026 20:00:00 GMT
+- **Score:** 15.7
+- **Razones:** keyword_hits:ai,modelo,model,research, preferred_domain, authority:9, recent:0d
+- **Enlace:** https://openai.com/index/the-demand-for-frontier-intelligence
+
+OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.
+
+---
+
+### 10. Securing the enterprise with AI detection and response
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -17,7 +134,7 @@ A sales manager asks an AI agent to prepare a customer briefing. It searches int
 
 ---
 
-### 2. The Download: AI’s impacts on cryptography and medicine
+### 11. The Download: AI’s impacts on cryptography and medicine
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -30,7 +147,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 3. Building the next cognitive network
+### 12. Building the next cognitive network
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -43,7 +160,7 @@ For decades, classical binary computing has formed the foundation of modern digi
 
 ---
 
-### 4. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually
+### 13. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -56,7 +173,7 @@ Anthropic has published new breakthroughs in a form of cryptography that has pot
 
 ---
 
-### 5. OpenAI and AWS expand partnership at re:Invent
+### 14. OpenAI and AWS expand partnership at re:Invent
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -69,7 +186,7 @@ OpenAI and AWS are expanding their partnership to help enterprises strengthen cy
 
 ---
 
-### 6. AI learns from us. How can we learn from AI?
+### 15. AI learns from us. How can we learn from AI?
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -82,7 +199,7 @@ OpenAI and AWS are expanding their partnership to help enterprises strengthen cy
 
 ---
 
-### 7. Greater Zurich: A frontier lab for physical AI
+### 16. Greater Zurich: A frontier lab for physical AI
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -95,7 +212,7 @@ Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed r
 
 ---
 
-### 8. The Download: AI’s prediction revolution and Starlink’s Iran controversy
+### 17. The Download: AI’s prediction revolution and Starlink’s Iran controversy
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -108,7 +225,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 9. Here’s what you need to know about AI’s potential threat to encryption
+### 18. Here’s what you need to know about AI’s potential threat to encryption
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -121,7 +238,7 @@ MIT Technology Review Explains: Let our writers untangle the complex, messy wo
 
 ---
 
-### 10. AI has helped crack the No. 1 problem in math. What now?
+### 19. AI has helped crack the No. 1 problem in math. What now?
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -134,7 +251,7 @@ This story originally appeared in The Algorithm, our weekly newsletter on AI. To
 
 ---
 
-### 11. Smart Biz iT builds a cyber coach for small businesses with dots
+### 20. Smart Biz iT builds a cyber coach for small businesses with dots
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -144,122 +261,5 @@ This story originally appeared in The Algorithm, our weekly newsletter on AI. To
 - **Enlace:** https://openai.com/business/customer-stories/smart-biz-it-dots
 
 Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.
-
----
-
-### 12. Netomi unlocks the agentic web for the enterprise
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Mon, 30 Nov 2026 08:00:00 GMT
-- **Score:** 13.7
-- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:0d
-- **Enlace:** https://openai.com/business/customer-stories/netomi-2026
-
-Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.
-
----
-
-### 13. People must remain in control of the future
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Mon, 30 Nov 2026 00:00:00 GMT
-- **Score:** 15.7
-- **Razones:** keyword_hits:ai,modelo,model,safety, preferred_domain, authority:9, recent:0d
-- **Enlace:** https://openai.com/index/people-must-remain-in-control-of-the-future
-
-OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.
-
----
-
-### 14. How cutting-edge prosthetics can help probe the human mind
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Fri, 27 Nov 2026 10:00:00 +0000
-- **Score:** 6.4
-- **Razones:** keyword_hits:ai, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/
-
-Over the last few weeks, I’ve been talking to Alexander (Avi) Davidson. There are a lot of remarkable things about Avi. He sustained a horrific injury as a teenager, which left him paralyzed and without a left hand. Today, he uses his own experience to guide his practice as a trauma therapist. He’s also taking&#8230;
-
----
-
-### 15. Our 2027 Innovators Under 35 competition is now open
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Fri, 27 Nov 2026 10:48:47 +0000
-- **Score:** 6.4
-- **Razones:** keyword_hits:research, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/
-
-Every year, the editors at MIT Technology Review select 35 of the world’s top young scientists, entrepreneurs, and inventors to honor as our newest class of Innovators Under 35. And starting today, our 2027 competition is officially open for nominations.&#160; We’re on the hunt for researchers and founders who are engineering solutions to some of&#8230;
-
----
-
-### 16. The Download: Innovators Under 35 nominations are open, and a bionic window into the mind
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Fri, 27 Nov 2026 13:00:00 +0000
-- **Score:** 6.4
-- **Razones:** keyword_hits:ai, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/
-
-This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Our 2027 Innovators Under 35 competition is now open Every year, MIT Technology Review honors 35 of the world&#8217;s brightest young scientists, entrepreneurs, and inventors in our Innovators Under 35 list.&#8230;
-
----
-
-### 17. The Download: Better bionic hands and AI’s natural-gas boom
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Thu, 26 Nov 2026 13:10:00 +0000
-- **Score:** 6.4
-- **Razones:** keyword_hits:ai, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/
-
-This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The next generation of bionic hands is here—and they can feel Avi Davidson lost his left hand as a teenager. Since then, he&#8217;s cycled through a few prosthetics. But his latest&#8230;
-
----
-
-### 18. AI is straining America’s open records systems
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Wed, 25 Nov 2026 10:00:00 +0000
-- **Score:** 6.4
-- **Razones:** keyword_hits:ai, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/
-
-In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer. During morning office hours at the town hall—a wood-frame structure built as a church in 1858—he also fielded public records requests. Recently, he&#8230;
-
----
-
-### 19. The Download: AI swamping open records, and firefighting for permafrost
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Wed, 25 Nov 2026 13:10:00 +0000
-- **Score:** 6.4
-- **Razones:** keyword_hits:ai, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/11/25/1149808/the-download-ai-open-records-permafrost-fires/
-
-This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI is straining America’s open records systems AI has intensified investors&#8217; interest in public records. Over the last few years, venture-backed startups have raised upwards of $100 million to collect data&#8230;
-
----
-
-### 20. How data centers are driving a US natural-gas boom
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Wed, 25 Nov 2026 17:00:00 +0000
-- **Score:** 6.4
-- **Razones:** keyword_hits:ai, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/
-
-In May 2025, my colleague David Rotman wrote a feature story describing how AI could keep us dependent on natural gas. Just 18 months later, I’ve lost count of how many times he’s already been proved right. Sure, it’s technically possible to meet the world’s rising electricity demand with other power sources, including renewables like&#8230;
 
 ---
