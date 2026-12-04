@@ -1,10 +1,127 @@
 # Curación de contenidos
 
-_Actualizado: 2026-12-03 08:34 UTC_
+_Actualizado: 2026-12-04 15:35 UTC_
 
 ## Selección priorizada
 
-### 1. Roundtables: What’s Working, What’s Changing, What’s Next in 2027
+### 1. Air-breathing engines are in a race for the lowest Earth orbits
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Fri, 04 Dec 2026 10:00:00 +0000
+- **Score:** 6.4
+- **Razones:** keyword_hits:ai, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/
+
+An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wispy atmosphere and use it&#8230;
+
+---
+
+### 2. Here’s how AI is hijacking the drug industry from the inside
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Fri, 04 Dec 2026 10:00:00 +0000
+- **Score:** 6.4
+- **Razones:** keyword_hits:ai, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/
+
+In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario&#8230;
+
+---
+
+### 3. The Download: Air-breathing satellites and AI’s drug industry takeover
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Fri, 04 Dec 2026 13:10:00 +0000
+- **Score:** 6.4
+- **Razones:** keyword_hits:ai, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/
+
+This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s&#8230;
+
+---
+
+### 4. The Download: A renewables power couple and encryption alarm bells
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Thu, 03 Dec 2026 13:10:00 +0000
+- **Score:** 6.4
+- **Razones:** keyword_hits:ai, authority:8, recent:1d
+- **Enlace:** https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/
+
+This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly,&#8230;
+
+---
+
+### 5. Building for two complementary modes of AI work
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Thu, 03 Dec 2026 14:00:00 +0000
+- **Score:** 6.4
+- **Razones:** keyword_hits:ai, authority:8, recent:1d
+- **Enlace:** https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/
+
+To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,&#8230;
+
+---
+
+### 6. Rethinking governance for AI at scale
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Thu, 03 Dec 2026 14:00:00 +0000
+- **Score:** 6.4
+- **Razones:** keyword_hits:ai, authority:8, recent:1d
+- **Enlace:** https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/
+
+The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint&#8230;
+
+---
+
+### 7. Pillsbury is rethinking access to its collective legal knowledge
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Thu, 03 Dec 2026 08:00:00 GMT
+- **Score:** 13.7
+- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:1d
+- **Enlace:** https://openai.com/business/customer-stories/pillsbury
+
+Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.
+
+---
+
+### 8. How we measure alignment
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Thu, 03 Dec 2026 12:00:00 GMT
+- **Score:** 13.7
+- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:1d
+- **Enlace:** https://openai.com/index/how-we-measure-alignment
+
+We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.
+
+---
+
+### 9. Intuit and OpenAI build NightFalcon to secure complex workflows
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Thu, 03 Dec 2026 14:00:00 GMT
+- **Score:** 13.7
+- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:1d
+- **Enlace:** https://openai.com/business/customer-stories/intuit
+
+NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.
+
+---
+
+### 10. Roundtables: What’s Working, What’s Changing, What’s Next in 2027
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -17,7 +134,7 @@ Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest stor
 
 ---
 
-### 2. The Download: Nvidia’s chip smuggling admission and the noise hurting animals
+### 11. The Download: Nvidia’s chip smuggling admission and the noise hurting animals
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -30,7 +147,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 3. How Leave a Nest’s CIO caught an outdated slide with his dot
+### 12. How Leave a Nest’s CIO caught an outdated slide with his dot
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -43,7 +160,7 @@ The day before a seminar, George Yoshida’s dot spotted an outdated slide. The 
 
 ---
 
-### 4. Bringing dots to more people in ChatGPT
+### 13. Bringing dots to more people in ChatGPT
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -56,7 +173,7 @@ Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant th
 
 ---
 
-### 5. Momentic builds software tests that adapt as products change
+### 14. Momentic builds software tests that adapt as products change
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -69,7 +186,7 @@ Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash a
 
 ---
 
-### 6. How GoDaddy brings OpenAI Daybreak into everyday security work
+### 15. How GoDaddy brings OpenAI Daybreak into everyday security work
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -82,7 +199,7 @@ GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage,
 
 ---
 
-### 7. OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots
+### 16. OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -95,7 +212,7 @@ OpenAI and Salesforce expand their partnership to bring sales, marketing, and re
 
 ---
 
-### 8. Joint statement on transition to post-quantum cryptography
+### 17. Joint statement on transition to post-quantum cryptography
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -108,7 +225,7 @@ Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back
 
 ---
 
-### 9. The demand for frontier intelligence
+### 18. The demand for frontier intelligence
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -121,7 +238,7 @@ OpenAI Economic Research examines how business use of frontier reasoning models 
 
 ---
 
-### 10. Securing the enterprise with AI detection and response
+### 19. Securing the enterprise with AI detection and response
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -134,7 +251,7 @@ A sales manager asks an AI agent to prepare a customer briefing. It searches int
 
 ---
 
-### 11. The Download: AI’s impacts on cryptography and medicine
+### 20. The Download: AI’s impacts on cryptography and medicine
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -144,122 +261,5 @@ A sales manager asks an AI agent to prepare a customer briefing. It searches int
 - **Enlace:** https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/
 
 This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with potential implications for algorithms that secure data against quantum&#8230;
-
----
-
-### 12. Building the next cognitive network
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Tue, 01 Dec 2026 15:00:00 +0000
-- **Score:** 6.4
-- **Razones:** keyword_hits:ai, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/
-
-For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.&#8230;
-
----
-
-### 13. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Tue, 01 Dec 2026 10:25:16 +0000
-- **Score:** 8.4
-- **Razones:** keyword_hits:ai,research, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/
-
-Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who&#8230;
-
----
-
-### 14. OpenAI and AWS expand partnership at re:Invent
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Tue, 01 Dec 2026 16:30:00 GMT
-- **Score:** 13.7
-- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:0d
-- **Enlace:** https://openai.com/index/openai-aws-reinvent-2026
-
-OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.
-
----
-
-### 15. AI learns from us. How can we learn from AI?
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Mon, 30 Nov 2026 10:00:00 +0000
-- **Score:** 6.4
-- **Razones:** keyword_hits:ai, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/
-
-“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores&#8230;
-
----
-
-### 16. Greater Zurich: A frontier lab for physical AI
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Mon, 30 Nov 2026 13:00:00 +0000
-- **Score:** 6.4
-- **Razones:** keyword_hits:ai, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/
-
-Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without&#8230;
-
----
-
-### 17. The Download: AI’s prediction revolution and Starlink’s Iran controversy
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Mon, 30 Nov 2026 13:10:00 +0000
-- **Score:** 6.4
-- **Razones:** keyword_hits:ai, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/
-
-This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI learns from us. How can we learn from AI? In this excerpt from their new book, The Prediction Revolution: AI and the Future of Science, out December 3, AI reporter&#8230;
-
----
-
-### 18. Here’s what you need to know about AI’s potential threat to encryption
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Mon, 30 Nov 2026 16:40:30 +0000
-- **Score:** 6.4
-- **Razones:** keyword_hits:ai, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/
-
-MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have&#8230;
-
----
-
-### 19. AI has helped crack the No. 1 problem in math. What now?
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Mon, 30 Nov 2026 18:19:07 +0000
-- **Score:** 6.4
-- **Razones:** keyword_hits:ai, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/
-
-This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in&#8230;
-
----
-
-### 20. Smart Biz iT builds a cyber coach for small businesses with dots
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Mon, 30 Nov 2026 00:00:00 GMT
-- **Score:** 11.7
-- **Razones:** keyword_hits:modelo,model, preferred_domain, authority:9, recent:0d
-- **Enlace:** https://openai.com/business/customer-stories/smart-biz-it-dots
-
-Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.
 
 ---
