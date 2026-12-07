@@ -1,10 +1,49 @@
 # Curación de contenidos
 
-_Actualizado: 2026-12-06 16:04 UTC_
+_Actualizado: 2026-12-07 20:26 UTC_
 
 ## Selección priorizada
 
-### 1. Joint statement from OpenAI and Anthropic on recent advances in cryptography
+### 1. OpenAI’s chief scientist: “We must establish a stopping point”
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Mon, 07 Dec 2026 11:21:08 +0000
+- **Score:** 6.4
+- **Razones:** keyword_hits:ai, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/
+
+Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that&#8230;
+
+---
+
+### 2. The Download: OpenAI’s chief scientist has an AI slowdown plan
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Mon, 07 Dec 2026 13:10:00 +0000
+- **Score:** 6.4
+- **Razones:** keyword_hits:ai, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/
+
+This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he&#8230;
+
+---
+
+### 3. AI’s cryptography scare exposed a communication problem that isn’t going away
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Mon, 07 Dec 2026 18:28:21 +0000
+- **Score:** 6.4
+- **Razones:** keyword_hits:ai, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/
+
+This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone&#8230;
+
+---
+
+### 4. Joint statement from OpenAI and Anthropic on recent advances in cryptography
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -17,7 +56,7 @@ OpenAI and Anthropic report weaknesses in some cryptography used online and supp
 
 ---
 
-### 2. Sierra completes 3 months of work in 2 days with Codex
+### 5. Sierra completes 3 months of work in 2 days with Codex
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -30,7 +69,7 @@ Sierra uses Codex to build and scale an internal AI platform that helps employee
 
 ---
 
-### 3. Expanding AI access for California’s public servants
+### 6. Expanding AI access for California’s public servants
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -43,7 +82,7 @@ Eligible California state and local agencies can get ChatGPT Enterprise with no 
 
 ---
 
-### 4. Air-breathing engines are in a race for the lowest Earth orbits
+### 7. Air-breathing engines are in a race for the lowest Earth orbits
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -56,7 +95,7 @@ An international race is on for dominion over very low Earth orbit, the region o
 
 ---
 
-### 5. Here’s how AI is hijacking the drug industry from the inside
+### 8. Here’s how AI is hijacking the drug industry from the inside
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -69,7 +108,7 @@ In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a ca
 
 ---
 
-### 6. The Download: Air-breathing satellites and AI’s drug industry takeover
+### 9. The Download: Air-breathing satellites and AI’s drug industry takeover
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -82,7 +121,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 7. The Download: A renewables power couple and encryption alarm bells
+### 10. The Download: A renewables power couple and encryption alarm bells
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -95,7 +134,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 8. Building for two complementary modes of AI work
+### 11. Building for two complementary modes of AI work
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -108,7 +147,7 @@ To decide how much authority to grant an AI system, first ask whether having a h
 
 ---
 
-### 9. Rethinking governance for AI at scale
+### 12. Rethinking governance for AI at scale
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -121,7 +160,7 @@ The golden rule of good design is: The most sophisticated solutions are almost i
 
 ---
 
-### 10. Pillsbury is rethinking access to its collective legal knowledge
+### 13. Pillsbury is rethinking access to its collective legal knowledge
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -134,7 +173,7 @@ Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm
 
 ---
 
-### 11. How we measure alignment
+### 14. How we measure alignment
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -147,7 +186,7 @@ We measure alignment through static evals, monitoring during training and deploy
 
 ---
 
-### 12. Intuit and OpenAI build NightFalcon to secure complex workflows
+### 15. Intuit and OpenAI build NightFalcon to secure complex workflows
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -160,7 +199,7 @@ NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilit
 
 ---
 
-### 13. Roundtables: What’s Working, What’s Changing, What’s Next in 2027
+### 16. Roundtables: What’s Working, What’s Changing, What’s Next in 2027
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -173,7 +212,7 @@ Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest stor
 
 ---
 
-### 14. The Download: Nvidia’s chip smuggling admission and the noise hurting animals
+### 17. The Download: Nvidia’s chip smuggling admission and the noise hurting animals
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -186,7 +225,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 15. How Leave a Nest’s CIO caught an outdated slide with his dot
+### 18. How Leave a Nest’s CIO caught an outdated slide with his dot
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -199,7 +238,7 @@ The day before a seminar, George Yoshida’s dot spotted an outdated slide. The 
 
 ---
 
-### 16. Bringing dots to more people in ChatGPT
+### 19. Bringing dots to more people in ChatGPT
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -212,7 +251,7 @@ Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant th
 
 ---
 
-### 17. Momentic builds software tests that adapt as products change
+### 20. Momentic builds software tests that adapt as products change
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -222,44 +261,5 @@ Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant th
 - **Enlace:** https://openai.com/business/customer-stories/momentic
 
 Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.
-
----
-
-### 18. How GoDaddy brings OpenAI Daybreak into everyday security work
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Wed, 02 Dec 2026 00:00:00 GMT
-- **Score:** 13.7
-- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:1d
-- **Enlace:** https://openai.com/business/customer-stories/godaddy
-
-GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.
-
----
-
-### 19. OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Wed, 02 Dec 2026 01:05:00 GMT
-- **Score:** 13.7
-- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:1d
-- **Enlace:** https://openai.com/index/expanding-our-salesforce-partnership
-
-OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.
-
----
-
-### 20. Joint statement on transition to post-quantum cryptography
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Wed, 02 Dec 2026 08:00:00 GMT
-- **Score:** 13.7
-- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:1d
-- **Enlace:** https://openai.com/index/joint-statement-post-quantum-cryptography
-
-Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.
 
 ---
