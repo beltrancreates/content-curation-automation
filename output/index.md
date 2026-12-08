@@ -1,10 +1,75 @@
 # Curación de contenidos
 
-_Actualizado: 2026-12-07 20:26 UTC_
+_Actualizado: 2026-12-08 19:14 UTC_
 
 ## Selección priorizada
 
-### 1. OpenAI’s chief scientist: “We must establish a stopping point”
+### 1. Why nostalgia and retro tech went mainstream this year
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Tue, 08 Dec 2026 09:40:15 +0000
+- **Score:** 6.4
+- **Razones:** keyword_hits:ai, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/
+
+Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100,000 followers by tinkering with old technology, from Game Boys to early-1980s speech synthesizers.&#160; As befits a streamer whose&#8230;
+
+---
+
+### 2. The Download: The retro tech revival and AI’s communication problem
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Tue, 08 Dec 2026 13:10:00 +0000
+- **Score:** 6.4
+- **Razones:** keyword_hits:ai, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/
+
+This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used to be a niche pursuit that would get you branded a Luddite, but over the past year,&#8230;
+
+---
+
+### 3. The creator of Pokémon Go has built an AI model that mirrors the real world
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Tue, 08 Dec 2026 17:00:00 +0000
+- **Score:** 8.4
+- **Razones:** keyword_hits:ai,model, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/
+
+Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models&#8230;
+
+---
+
+### 4. Millennium expands access to OpenAI models and expertise
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Tue, 08 Dec 2026 05:00:00 GMT
+- **Score:** 13.7
+- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:0d
+- **Enlace:** https://openai.com/index/millennium-expands-openai-access
+
+Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.
+
+---
+
+### 5. Perplexity builds and secures AI search with Codex and Daybreak
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Tue, 08 Dec 2026 08:00:00 GMT
+- **Score:** 13.7
+- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:0d
+- **Enlace:** https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex
+
+See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.
+
+---
+
+### 6. OpenAI’s chief scientist: “We must establish a stopping point”
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -17,7 +82,7 @@ Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more 
 
 ---
 
-### 2. The Download: OpenAI’s chief scientist has an AI slowdown plan
+### 7. The Download: OpenAI’s chief scientist has an AI slowdown plan
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -30,7 +95,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 3. AI’s cryptography scare exposed a communication problem that isn’t going away
+### 8. AI’s cryptography scare exposed a communication problem that isn’t going away
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -43,7 +108,7 @@ This story originally appeared in The Algorithm, our weekly newsletter on AI. To
 
 ---
 
-### 4. Joint statement from OpenAI and Anthropic on recent advances in cryptography
+### 9. Joint statement from OpenAI and Anthropic on recent advances in cryptography
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -56,7 +121,7 @@ OpenAI and Anthropic report weaknesses in some cryptography used online and supp
 
 ---
 
-### 5. Sierra completes 3 months of work in 2 days with Codex
+### 10. Sierra completes 3 months of work in 2 days with Codex
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -69,7 +134,7 @@ Sierra uses Codex to build and scale an internal AI platform that helps employee
 
 ---
 
-### 6. Expanding AI access for California’s public servants
+### 11. Expanding AI access for California’s public servants
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -82,7 +147,7 @@ Eligible California state and local agencies can get ChatGPT Enterprise with no 
 
 ---
 
-### 7. Air-breathing engines are in a race for the lowest Earth orbits
+### 12. Air-breathing engines are in a race for the lowest Earth orbits
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -95,7 +160,7 @@ An international race is on for dominion over very low Earth orbit, the region o
 
 ---
 
-### 8. Here’s how AI is hijacking the drug industry from the inside
+### 13. Here’s how AI is hijacking the drug industry from the inside
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -108,7 +173,7 @@ In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a ca
 
 ---
 
-### 9. The Download: Air-breathing satellites and AI’s drug industry takeover
+### 14. The Download: Air-breathing satellites and AI’s drug industry takeover
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -121,7 +186,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 10. The Download: A renewables power couple and encryption alarm bells
+### 15. The Download: A renewables power couple and encryption alarm bells
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -134,7 +199,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 11. Building for two complementary modes of AI work
+### 16. Building for two complementary modes of AI work
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -147,7 +212,7 @@ To decide how much authority to grant an AI system, first ask whether having a h
 
 ---
 
-### 12. Rethinking governance for AI at scale
+### 17. Rethinking governance for AI at scale
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -160,7 +225,7 @@ The golden rule of good design is: The most sophisticated solutions are almost i
 
 ---
 
-### 13. Pillsbury is rethinking access to its collective legal knowledge
+### 18. Pillsbury is rethinking access to its collective legal knowledge
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -173,7 +238,7 @@ Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm
 
 ---
 
-### 14. How we measure alignment
+### 19. How we measure alignment
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -186,7 +251,7 @@ We measure alignment through static evals, monitoring during training and deploy
 
 ---
 
-### 15. Intuit and OpenAI build NightFalcon to secure complex workflows
+### 20. Intuit and OpenAI build NightFalcon to secure complex workflows
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -196,70 +261,5 @@ We measure alignment through static evals, monitoring during training and deploy
 - **Enlace:** https://openai.com/business/customer-stories/intuit
 
 NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.
-
----
-
-### 16. Roundtables: What’s Working, What’s Changing, What’s Next in 2027
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Wed, 02 Dec 2026 10:00:00 +0000
-- **Score:** 6.4
-- **Razones:** keyword_hits:ai, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/
-
-Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Huckins as they dissect what happened and look&#8230;
-
----
-
-### 17. The Download: Nvidia’s chip smuggling admission and the noise hurting animals
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Wed, 02 Dec 2026 13:10:00 +0000
-- **Score:** 6.4
-- **Razones:** keyword_hits:ai, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/
-
-This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia&#8217;s chips were being diverted to China, Jensen Huang yesterday acknowledged for the first time that&#8230;
-
----
-
-### 18. How Leave a Nest’s CIO caught an outdated slide with his dot
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Wed, 02 Dec 2026 20:00:00 GMT
-- **Score:** 11.7
-- **Razones:** keyword_hits:modelo,model, preferred_domain, authority:9, recent:0d
-- **Enlace:** https://openai.com/business/customer-stories/leave-a-nest
-
-The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.
-
----
-
-### 19. Bringing dots to more people in ChatGPT
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Wed, 02 Dec 2026 00:00:00 GMT
-- **Score:** 13.7
-- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:1d
-- **Enlace:** https://openai.com/index/bringing-dots-to-more-people-in-chatgpt
-
-Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.
-
----
-
-### 20. Momentic builds software tests that adapt as products change
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Wed, 02 Dec 2026 00:00:00 GMT
-- **Score:** 13.7
-- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:1d
-- **Enlace:** https://openai.com/business/customer-stories/momentic
-
-Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.
 
 ---
