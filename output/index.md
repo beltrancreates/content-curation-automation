@@ -1,10 +1,88 @@
 # Curación de contenidos
 
-_Actualizado: 2026-12-08 19:14 UTC_
+_Actualizado: 2026-12-09 21:56 UTC_
 
 ## Selección priorizada
 
-### 1. Why nostalgia and retro tech went mainstream this year
+### 1. The Download: AI maps the world, and reverse game theory
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Wed, 09 Dec 2026 13:10:00 +0000
+- **Score:** 8.4
+- **Razones:** keyword_hits:ai,model, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/
+
+This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into&#8230;
+
+---
+
+### 2. A landmark report forecast AI doom by 2030. We checked if it’s on track
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Wed, 09 Dec 2026 14:54:05 +0000
+- **Score:** 8.4
+- **Razones:** keyword_hits:ai,research, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/
+
+In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks&#8230;
+
+---
+
+### 3. Scaling a coordinated response to critical vulnerabilities
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Tue, 08 Dec 2026 18:00:00 GMT
+- **Score:** 13.7
+- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:1d
+- **Enlace:** https://openai.com/index/vulnerability-response-with-ai
+
+Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.
+
+---
+
+### 4. OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Wed, 09 Dec 2026 18:00:00 GMT
+- **Score:** 13.7
+- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:0d
+- **Enlace:** https://openai.com/index/violence-interventions-in-chatgpt
+
+Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.
+
+---
+
+### 5. How much water and electricity does AI use?
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Wed, 09 Dec 2026 09:00:00 GMT
+- **Score:** 15.7
+- **Razones:** keyword_hits:ai,modelo,model,research, preferred_domain, authority:9, recent:0d
+- **Enlace:** https://openai.com/index/how-much-water-and-electricity-does-ai-use
+
+New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.
+
+---
+
+### 6. How Mazda and OpenAI are rethinking automotive design with Astra
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Wed, 09 Dec 2026 16:00:00 GMT
+- **Score:** 15.7
+- **Razones:** keyword_hits:ai,modelo,model,research, preferred_domain, authority:9, recent:0d
+- **Enlace:** https://openai.com/index/mazda-openai-automotive-design-astra
+
+Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.
+
+---
+
+### 7. Why nostalgia and retro tech went mainstream this year
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -17,7 +95,7 @@ Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone 
 
 ---
 
-### 2. The Download: The retro tech revival and AI’s communication problem
+### 8. The Download: The retro tech revival and AI’s communication problem
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -30,7 +108,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 3. The creator of Pokémon Go has built an AI model that mirrors the real world
+### 9. The creator of Pokémon Go has built an AI model that mirrors the real world
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -43,7 +121,7 @@ Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor d
 
 ---
 
-### 4. Millennium expands access to OpenAI models and expertise
+### 10. Millennium expands access to OpenAI models and expertise
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -56,7 +134,7 @@ Millennium is expanding access to ChatGPT and Codex under a multiyear agreement.
 
 ---
 
-### 5. Perplexity builds and secures AI search with Codex and Daybreak
+### 11. Perplexity builds and secures AI search with Codex and Daybreak
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -69,7 +147,7 @@ See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, 
 
 ---
 
-### 6. OpenAI’s chief scientist: “We must establish a stopping point”
+### 12. OpenAI’s chief scientist: “We must establish a stopping point”
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -82,7 +160,7 @@ Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more 
 
 ---
 
-### 7. The Download: OpenAI’s chief scientist has an AI slowdown plan
+### 13. The Download: OpenAI’s chief scientist has an AI slowdown plan
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -95,7 +173,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 8. AI’s cryptography scare exposed a communication problem that isn’t going away
+### 14. AI’s cryptography scare exposed a communication problem that isn’t going away
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -108,7 +186,7 @@ This story originally appeared in The Algorithm, our weekly newsletter on AI. To
 
 ---
 
-### 9. Joint statement from OpenAI and Anthropic on recent advances in cryptography
+### 15. Joint statement from OpenAI and Anthropic on recent advances in cryptography
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -121,7 +199,7 @@ OpenAI and Anthropic report weaknesses in some cryptography used online and supp
 
 ---
 
-### 10. Sierra completes 3 months of work in 2 days with Codex
+### 16. Sierra completes 3 months of work in 2 days with Codex
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -134,7 +212,7 @@ Sierra uses Codex to build and scale an internal AI platform that helps employee
 
 ---
 
-### 11. Expanding AI access for California’s public servants
+### 17. Expanding AI access for California’s public servants
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -147,7 +225,7 @@ Eligible California state and local agencies can get ChatGPT Enterprise with no 
 
 ---
 
-### 12. Air-breathing engines are in a race for the lowest Earth orbits
+### 18. Air-breathing engines are in a race for the lowest Earth orbits
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -160,7 +238,7 @@ An international race is on for dominion over very low Earth orbit, the region o
 
 ---
 
-### 13. Here’s how AI is hijacking the drug industry from the inside
+### 19. Here’s how AI is hijacking the drug industry from the inside
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -173,7 +251,7 @@ In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a ca
 
 ---
 
-### 14. The Download: Air-breathing satellites and AI’s drug industry takeover
+### 20. The Download: Air-breathing satellites and AI’s drug industry takeover
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -183,83 +261,5 @@ In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a ca
 - **Enlace:** https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/
 
 This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s&#8230;
-
----
-
-### 15. The Download: A renewables power couple and encryption alarm bells
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Thu, 03 Dec 2026 13:10:00 +0000
-- **Score:** 6.4
-- **Razones:** keyword_hits:ai, authority:8, recent:1d
-- **Enlace:** https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/
-
-This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly,&#8230;
-
----
-
-### 16. Building for two complementary modes of AI work
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Thu, 03 Dec 2026 14:00:00 +0000
-- **Score:** 6.4
-- **Razones:** keyword_hits:ai, authority:8, recent:1d
-- **Enlace:** https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/
-
-To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,&#8230;
-
----
-
-### 17. Rethinking governance for AI at scale
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Thu, 03 Dec 2026 14:00:00 +0000
-- **Score:** 6.4
-- **Razones:** keyword_hits:ai, authority:8, recent:1d
-- **Enlace:** https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/
-
-The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint&#8230;
-
----
-
-### 18. Pillsbury is rethinking access to its collective legal knowledge
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Thu, 03 Dec 2026 08:00:00 GMT
-- **Score:** 13.7
-- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:1d
-- **Enlace:** https://openai.com/business/customer-stories/pillsbury
-
-Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.
-
----
-
-### 19. How we measure alignment
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Thu, 03 Dec 2026 12:00:00 GMT
-- **Score:** 13.7
-- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:1d
-- **Enlace:** https://openai.com/index/how-we-measure-alignment
-
-We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.
-
----
-
-### 20. Intuit and OpenAI build NightFalcon to secure complex workflows
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Thu, 03 Dec 2026 14:00:00 GMT
-- **Score:** 13.7
-- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:1d
-- **Enlace:** https://openai.com/business/customer-stories/intuit
-
-NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.
 
 ---
