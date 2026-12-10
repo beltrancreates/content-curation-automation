@@ -1,10 +1,88 @@
 # Curación de contenidos
 
-_Actualizado: 2026-12-09 21:56 UTC_
+_Actualizado: 2026-12-10 23:41 UTC_
 
 ## Selección priorizada
 
-### 1. The Download: AI maps the world, and reverse game theory
+### 1. The Download: An AI doomsday forecast and the end of gas stations
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Thu, 10 Dec 2026 13:10:00 +0000
+- **Score:** 6.4
+- **Razones:** keyword_hits:ai, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/
+
+This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project released “AI 2027,” an influential report that attempted to predict,&#8230;
+
+---
+
+### 2. The EV transition is coming. What happens to gas stations?
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Thu, 10 Dec 2026 11:00:00 +0000
+- **Score:** 8.4
+- **Razones:** keyword_hits:ai,research, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/
+
+Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly won’t need all the gas stations we have in operation today. As researchers found in a new study, we’ll probably be&#8230;
+
+---
+
+### 3. Reconstructing molecular structures with AI
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Thu, 10 Dec 2026 08:00:00 GMT
+- **Score:** 13.7
+- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:0d
+- **Enlace:** https://openai.com/index/reconstructing-molecular-structures-with-ai
+
+OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.
+
+---
+
+### 4. Additional privacy information for Australian users
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Thu, 10 Dec 2026 12:00:00 GMT
+- **Score:** 13.7
+- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:0d
+- **Enlace:** https://openai.com/policies/au-privacy-information
+
+Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.
+
+---
+
+### 5. Honoring human rights defenders
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Thu, 10 Dec 2026 14:00:00 GMT
+- **Score:** 13.7
+- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:0d
+- **Enlace:** https://openai.com/index/honoring-human-rights-defenders
+
+On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.
+
+---
+
+### 6. Investing in San Francisco
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Thu, 10 Dec 2026 15:00:00 GMT
+- **Score:** 13.7
+- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:0d
+- **Enlace:** https://openai.com/index/investing-in-san-francisco-housing
+
+OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.
+
+---
+
+### 7. The Download: AI maps the world, and reverse game theory
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -17,7 +95,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 2. A landmark report forecast AI doom by 2030. We checked if it’s on track
+### 8. A landmark report forecast AI doom by 2030. We checked if it’s on track
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -30,7 +108,7 @@ In April 2025, a nonprofit research group called the AI Futures Project released
 
 ---
 
-### 3. Scaling a coordinated response to critical vulnerabilities
+### 9. Scaling a coordinated response to critical vulnerabilities
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -43,7 +121,7 @@ Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks a
 
 ---
 
-### 4. OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm
+### 10. OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -56,7 +134,7 @@ Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat 
 
 ---
 
-### 5. How much water and electricity does AI use?
+### 11. How much water and electricity does AI use?
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -69,7 +147,7 @@ New research estimates the energy, water and emissions used to answer ChatGPT an
 
 ---
 
-### 6. How Mazda and OpenAI are rethinking automotive design with Astra
+### 12. How Mazda and OpenAI are rethinking automotive design with Astra
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -82,7 +160,7 @@ Mazda and OpenAI explore AI agents for automotive design, using simulations to t
 
 ---
 
-### 7. Why nostalgia and retro tech went mainstream this year
+### 13. Why nostalgia and retro tech went mainstream this year
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -95,7 +173,7 @@ Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone 
 
 ---
 
-### 8. The Download: The retro tech revival and AI’s communication problem
+### 14. The Download: The retro tech revival and AI’s communication problem
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -108,7 +186,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 9. The creator of Pokémon Go has built an AI model that mirrors the real world
+### 15. The creator of Pokémon Go has built an AI model that mirrors the real world
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -121,7 +199,7 @@ Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor d
 
 ---
 
-### 10. Millennium expands access to OpenAI models and expertise
+### 16. Millennium expands access to OpenAI models and expertise
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -134,7 +212,7 @@ Millennium is expanding access to ChatGPT and Codex under a multiyear agreement.
 
 ---
 
-### 11. Perplexity builds and secures AI search with Codex and Daybreak
+### 17. Perplexity builds and secures AI search with Codex and Daybreak
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -147,7 +225,7 @@ See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, 
 
 ---
 
-### 12. OpenAI’s chief scientist: “We must establish a stopping point”
+### 18. OpenAI’s chief scientist: “We must establish a stopping point”
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -160,7 +238,7 @@ Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more 
 
 ---
 
-### 13. The Download: OpenAI’s chief scientist has an AI slowdown plan
+### 19. The Download: OpenAI’s chief scientist has an AI slowdown plan
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -173,7 +251,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 14. AI’s cryptography scare exposed a communication problem that isn’t going away
+### 20. AI’s cryptography scare exposed a communication problem that isn’t going away
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -183,83 +261,5 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 - **Enlace:** https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/
 
 This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone&#8230;
-
----
-
-### 15. Joint statement from OpenAI and Anthropic on recent advances in cryptography
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Sat, 05 Dec 2026 09:00:00 GMT
-- **Score:** 13.7
-- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:1d
-- **Enlace:** https://openai.com/index/joint-statement-recent-advances-cryptography
-
-OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.
-
----
-
-### 16. Sierra completes 3 months of work in 2 days with Codex
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Fri, 04 Dec 2026 00:00:00 GMT
-- **Score:** 13.7
-- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:1d
-- **Enlace:** https://openai.com/business/customer-stories/sierra-internal-ai-codex
-
-Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.
-
----
-
-### 17. Expanding AI access for California’s public servants
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Fri, 04 Dec 2026 16:00:00 GMT
-- **Score:** 13.7
-- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:1d
-- **Enlace:** https://openai.com/index/expanding-ai-access-california-government
-
-Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.
-
----
-
-### 18. Air-breathing engines are in a race for the lowest Earth orbits
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Fri, 04 Dec 2026 10:00:00 +0000
-- **Score:** 6.4
-- **Razones:** keyword_hits:ai, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/
-
-An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wispy atmosphere and use it&#8230;
-
----
-
-### 19. Here’s how AI is hijacking the drug industry from the inside
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Fri, 04 Dec 2026 10:00:00 +0000
-- **Score:** 6.4
-- **Razones:** keyword_hits:ai, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/
-
-In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario&#8230;
-
----
-
-### 20. The Download: Air-breathing satellites and AI’s drug industry takeover
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Fri, 04 Dec 2026 13:10:00 +0000
-- **Score:** 6.4
-- **Razones:** keyword_hits:ai, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/
-
-This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s&#8230;
 
 ---
