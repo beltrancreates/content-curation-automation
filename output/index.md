@@ -1,10 +1,75 @@
 # Curación de contenidos
 
-_Actualizado: 2026-12-10 23:41 UTC_
+_Actualizado: 2026-12-12 00:03 UTC_
 
 ## Selección priorizada
 
-### 1. The Download: An AI doomsday forecast and the end of gas stations
+### 1. AI is infiltrating IVF. We don’t know if it’s actually helping.
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Fri, 11 Dec 2026 10:00:00 +0000
+- **Score:** 8.4
+- **Razones:** keyword_hits:artificial intelligence,ai, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/
+
+Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI and automation—whether to screen sperm, analyze eggs, aid&#8230;
+
+---
+
+### 2. The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Fri, 11 Dec 2026 13:10:00 +0000
+- **Score:** 8.4
+- **Razones:** keyword_hits:artificial intelligence,ai, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/
+
+This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to help people have babies.&#160; That’s the hope of&#8230;
+
+---
+
+### 3. The silent consensus
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Wed, 18 Nov 2026 10:00:00 GMT
+- **Score:** 9.7
+- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:23d, duplicate
+- **Enlace:** https://openai.com/index/the-silent-consensus
+
+Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions.
+
+---
+
+### 4. How Mozilla used GPT-6 Cyber to find 146 Firefox bugs
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Fri, 11 Dec 2026 00:00:00 GMT
+- **Score:** 11.7
+- **Razones:** keyword_hits:modelo,model, preferred_domain, authority:9, recent:1d
+- **Enlace:** https://openai.com/business/customer-stories/mozilla-firefox-security
+
+Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.
+
+---
+
+### 5. Introducing GPT‑6.3 Astra
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Fri, 11 Dec 2026 19:00:00 GMT
+- **Score:** 11.7
+- **Razones:** keyword_hits:modelo,model, preferred_domain, authority:9, recent:0d
+- **Enlace:** https://openai.com/index/introducing-gpt-6-3-astra
+
+We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.
+
+---
+
+### 6. The Download: An AI doomsday forecast and the end of gas stations
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -17,7 +82,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 2. The EV transition is coming. What happens to gas stations?
+### 7. The EV transition is coming. What happens to gas stations?
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -30,7 +95,7 @@ Imagine a future where most drivers have switched to EVs and there are just a ha
 
 ---
 
-### 3. Reconstructing molecular structures with AI
+### 8. Reconstructing molecular structures with AI
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -43,7 +108,7 @@ OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM ta
 
 ---
 
-### 4. Additional privacy information for Australian users
+### 9. Additional privacy information for Australian users
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -56,7 +121,7 @@ Learn what personal information OpenAI’s computer programs may use to manage a
 
 ---
 
-### 5. Honoring human rights defenders
+### 10. Honoring human rights defenders
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -69,7 +134,7 @@ On Human Rights Day, OpenAI shares resources for human rights defenders who use 
 
 ---
 
-### 6. Investing in San Francisco
+### 11. Investing in San Francisco
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -82,7 +147,7 @@ OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund
 
 ---
 
-### 7. The Download: AI maps the world, and reverse game theory
+### 12. The Download: AI maps the world, and reverse game theory
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -95,7 +160,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 8. A landmark report forecast AI doom by 2030. We checked if it’s on track
+### 13. A landmark report forecast AI doom by 2030. We checked if it’s on track
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -108,7 +173,7 @@ In April 2025, a nonprofit research group called the AI Futures Project released
 
 ---
 
-### 9. Scaling a coordinated response to critical vulnerabilities
+### 14. Scaling a coordinated response to critical vulnerabilities
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -121,7 +186,7 @@ Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks a
 
 ---
 
-### 10. OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm
+### 15. OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -134,7 +199,7 @@ Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat 
 
 ---
 
-### 11. How much water and electricity does AI use?
+### 16. How much water and electricity does AI use?
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -147,7 +212,7 @@ New research estimates the energy, water and emissions used to answer ChatGPT an
 
 ---
 
-### 12. How Mazda and OpenAI are rethinking automotive design with Astra
+### 17. How Mazda and OpenAI are rethinking automotive design with Astra
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -160,7 +225,7 @@ Mazda and OpenAI explore AI agents for automotive design, using simulations to t
 
 ---
 
-### 13. Why nostalgia and retro tech went mainstream this year
+### 18. Why nostalgia and retro tech went mainstream this year
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -173,7 +238,7 @@ Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone 
 
 ---
 
-### 14. The Download: The retro tech revival and AI’s communication problem
+### 19. The Download: The retro tech revival and AI’s communication problem
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -186,7 +251,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 15. The creator of Pokémon Go has built an AI model that mirrors the real world
+### 20. The creator of Pokémon Go has built an AI model that mirrors the real world
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -196,70 +261,5 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 - **Enlace:** https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/
 
 Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models&#8230;
-
----
-
-### 16. Millennium expands access to OpenAI models and expertise
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Tue, 08 Dec 2026 05:00:00 GMT
-- **Score:** 13.7
-- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:0d
-- **Enlace:** https://openai.com/index/millennium-expands-openai-access
-
-Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.
-
----
-
-### 17. Perplexity builds and secures AI search with Codex and Daybreak
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Tue, 08 Dec 2026 08:00:00 GMT
-- **Score:** 13.7
-- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:0d
-- **Enlace:** https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex
-
-See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.
-
----
-
-### 18. OpenAI’s chief scientist: “We must establish a stopping point”
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Mon, 07 Dec 2026 11:21:08 +0000
-- **Score:** 6.4
-- **Razones:** keyword_hits:ai, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/
-
-Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that&#8230;
-
----
-
-### 19. The Download: OpenAI’s chief scientist has an AI slowdown plan
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Mon, 07 Dec 2026 13:10:00 +0000
-- **Score:** 6.4
-- **Razones:** keyword_hits:ai, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/
-
-This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he&#8230;
-
----
-
-### 20. AI’s cryptography scare exposed a communication problem that isn’t going away
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Mon, 07 Dec 2026 18:28:21 +0000
-- **Score:** 6.4
-- **Razones:** keyword_hits:ai, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/
-
-This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone&#8230;
 
 ---
