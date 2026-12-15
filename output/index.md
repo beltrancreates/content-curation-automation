@@ -1,10 +1,140 @@
 # Curación de contenidos
 
-_Actualizado: 2026-12-13 22:29 UTC_
+_Actualizado: 2026-12-15 03:03 UTC_
 
 ## Selección priorizada
 
-### 1. AI is infiltrating IVF. We don’t know if it’s actually helping.
+### 1. The AI clone economy
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Mon, 14 Dec 2026 18:07:49 +0000
+- **Score:** 6.4
+- **Razones:** keyword_hits:ai, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/
+
+This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was&#8230;
+
+---
+
+### 2. Everyday work with ChatGPT
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Thu, 23 Apr 2026 10:00:00 GMT
+- **Score:** 7.699999999999999
+- **Razones:** keyword_hits:modelo,model,research, preferred_domain, authority:9, old:235d, duplicate
+- **Enlace:** https://openai.com/academy/how-to-use-chatgpt-work-for-everyday-tasks
+
+Learn practical ChatGPT workflows for recurring tasks, updates, research, planning, and team operations.
+
+---
+
+### 3. The Download: AI clones of doctors and not-quite-breakthroughs
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Mon, 14 Dec 2026 13:10:00 +0000
+- **Score:** 8.4
+- **Razones:** keyword_hits:ai,research, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/
+
+This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. But a wave of startups is&#8230;
+
+---
+
+### 4. At CodeRabbit, a designer turns ideas into software with Codex
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Mon, 14 Dec 2026 00:00:00 GMT
+- **Score:** 11.7
+- **Razones:** keyword_hits:modelo,model, preferred_domain, authority:9, recent:1d
+- **Enlace:** https://openai.com/business/customer-stories/coderabbit-design-production-codex
+
+From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.
+
+---
+
+### 5. How teams across MIXI build software with Codex
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Mon, 14 Dec 2026 00:00:00 GMT
+- **Score:** 11.7
+- **Razones:** keyword_hits:modelo,model, preferred_domain, authority:9, recent:1d
+- **Enlace:** https://openai.com/business/customer-stories/mixi-codex
+
+MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.
+
+---
+
+### 6. Meet Skydive
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Mon, 14 Dec 2026 18:00:00 GMT
+- **Score:** 11.7
+- **Razones:** keyword_hits:modelo,model, preferred_domain, authority:9, recent:0d
+- **Enlace:** https://openai.com/index/meet-skydive
+
+Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.
+
+---
+
+### 7. Ollive AI keeps agents in check with the Decisions API and Codex
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Mon, 14 Dec 2026 00:00:00 GMT
+- **Score:** 13.7
+- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:1d
+- **Enlace:** https://openai.com/business/customer-stories/ollive-ai-decisions-api
+
+Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.
+
+---
+
+### 8. OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Mon, 14 Dec 2026 20:00:00 GMT
+- **Score:** 13.7
+- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:0d
+- **Enlace:** https://openai.com/index/norad-tracks-santa-2026
+
+Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.
+
+---
+
+### 9. Preserving human understanding in the age of superintelligence
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Mon, 14 Dec 2026 12:00:00 GMT
+- **Score:** 15.7
+- **Razones:** keyword_hits:ai,modelo,model,research, preferred_domain, authority:9, recent:0d
+- **Enlace:** https://openai.com/index/preserving-human-understanding
+
+OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.
+
+---
+
+### 10. Is insurance the answer?
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Mon, 14 Dec 2026 18:00:00 GMT
+- **Score:** 15.7
+- **Razones:** keyword_hits:ai,modelo,model,research, preferred_domain, authority:9, recent:0d
+- **Enlace:** https://openai.com/index/is-insurance-the-answer
+
+Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.
+
+---
+
+### 11. AI is infiltrating IVF. We don’t know if it’s actually helping.
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -17,7 +147,7 @@ Artificial intelligence is rapidly infiltrating medicine. AI tools are being use
 
 ---
 
-### 2. The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan
+### 12. The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -30,7 +160,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 3. The silent consensus
+### 13. The silent consensus
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -43,7 +173,7 @@ Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI cou
 
 ---
 
-### 4. How Mozilla used GPT-6 Cyber to find 146 Firefox bugs
+### 14. How Mozilla used GPT-6 Cyber to find 146 Firefox bugs
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -56,7 +186,7 @@ Mozilla reported finding 146 Firefox bugs in about three weeks of testing with G
 
 ---
 
-### 5. Introducing GPT‑6.3 Astra
+### 15. Introducing GPT‑6.3 Astra
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -69,7 +199,7 @@ We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest wor
 
 ---
 
-### 6. The Download: An AI doomsday forecast and the end of gas stations
+### 16. The Download: An AI doomsday forecast and the end of gas stations
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -82,7 +212,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 7. The EV transition is coming. What happens to gas stations?
+### 17. The EV transition is coming. What happens to gas stations?
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -95,7 +225,7 @@ Imagine a future where most drivers have switched to EVs and there are just a ha
 
 ---
 
-### 8. Reconstructing molecular structures with AI
+### 18. Reconstructing molecular structures with AI
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -108,7 +238,7 @@ OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM ta
 
 ---
 
-### 9. Additional privacy information for Australian users
+### 19. Additional privacy information for Australian users
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -121,7 +251,7 @@ Learn what personal information OpenAI’s computer programs may use to manage a
 
 ---
 
-### 10. Honoring human rights defenders
+### 20. Honoring human rights defenders
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -131,135 +261,5 @@ Learn what personal information OpenAI’s computer programs may use to manage a
 - **Enlace:** https://openai.com/index/honoring-human-rights-defenders
 
 On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.
-
----
-
-### 11. Investing in San Francisco
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Thu, 10 Dec 2026 15:00:00 GMT
-- **Score:** 13.7
-- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:0d
-- **Enlace:** https://openai.com/index/investing-in-san-francisco-housing
-
-OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.
-
----
-
-### 12. The Download: AI maps the world, and reverse game theory
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Wed, 09 Dec 2026 13:10:00 +0000
-- **Score:** 8.4
-- **Razones:** keyword_hits:ai,model, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/
-
-This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into&#8230;
-
----
-
-### 13. A landmark report forecast AI doom by 2030. We checked if it’s on track
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Wed, 09 Dec 2026 14:54:05 +0000
-- **Score:** 8.4
-- **Razones:** keyword_hits:ai,research, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/
-
-In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks&#8230;
-
----
-
-### 14. Scaling a coordinated response to critical vulnerabilities
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Tue, 08 Dec 2026 18:00:00 GMT
-- **Score:** 13.7
-- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:1d
-- **Enlace:** https://openai.com/index/vulnerability-response-with-ai
-
-Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.
-
----
-
-### 15. OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Wed, 09 Dec 2026 18:00:00 GMT
-- **Score:** 13.7
-- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:0d
-- **Enlace:** https://openai.com/index/violence-interventions-in-chatgpt
-
-Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.
-
----
-
-### 16. How much water and electricity does AI use?
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Wed, 09 Dec 2026 09:00:00 GMT
-- **Score:** 15.7
-- **Razones:** keyword_hits:ai,modelo,model,research, preferred_domain, authority:9, recent:0d
-- **Enlace:** https://openai.com/index/how-much-water-and-electricity-does-ai-use
-
-New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.
-
----
-
-### 17. How Mazda and OpenAI are rethinking automotive design with Astra
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Wed, 09 Dec 2026 16:00:00 GMT
-- **Score:** 15.7
-- **Razones:** keyword_hits:ai,modelo,model,research, preferred_domain, authority:9, recent:0d
-- **Enlace:** https://openai.com/index/mazda-openai-automotive-design-astra
-
-Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.
-
----
-
-### 18. Why nostalgia and retro tech went mainstream this year
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Tue, 08 Dec 2026 09:40:15 +0000
-- **Score:** 6.4
-- **Razones:** keyword_hits:ai, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/
-
-Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100,000 followers by tinkering with old technology, from Game Boys to early-1980s speech synthesizers.&#160; As befits a streamer whose&#8230;
-
----
-
-### 19. The Download: The retro tech revival and AI’s communication problem
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Tue, 08 Dec 2026 13:10:00 +0000
-- **Score:** 6.4
-- **Razones:** keyword_hits:ai, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/
-
-This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used to be a niche pursuit that would get you branded a Luddite, but over the past year,&#8230;
-
----
-
-### 20. The creator of Pokémon Go has built an AI model that mirrors the real world
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Tue, 08 Dec 2026 17:00:00 +0000
-- **Score:** 8.4
-- **Razones:** keyword_hits:ai,model, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/
-
-Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models&#8230;
 
 ---
