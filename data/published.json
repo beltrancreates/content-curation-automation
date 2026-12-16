@@ -52182,5 +52182,229 @@
       "authority:8",
       "recent:0d"
     ]
+  },
+  {
+    "id": "69b0f9e3da4c2433e417ff3db5f02e92a42a363e1ba3bcec51fcee7b392271c4",
+    "title": "The judgement bubble",
+    "link": "https://openai.com/index/the-judgement-bubble",
+    "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+    "published": "Tue, 15 Dec 2026 18:00:00 GMT",
+    "source_name": "OpenAI Blog",
+    "source_url": "https://openai.com/news/rss.xml",
+    "source_type": "rss",
+    "authority_weight": 9,
+    "source_tags": [
+      "ia",
+      "tecnologia",
+      "modelos"
+    ],
+    "domain": "openai.com",
+    "status": "review",
+    "score": 13.7,
+    "reasons": [
+      "keyword_hits:ai,modelo,model",
+      "preferred_domain",
+      "authority:9",
+      "recent:0d"
+    ]
+  },
+  {
+    "id": "48a78baafcf21826f189957a5b8c3b2fa1f49dcceb869201df734aec612b67a8",
+    "title": "Dynamic Weird Machine Programming",
+    "link": "https://openai.com/index/dynamic-weird-machine-programming",
+    "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+    "published": "Tue, 15 Dec 2026 18:00:00 GMT",
+    "source_name": "OpenAI Blog",
+    "source_url": "https://openai.com/news/rss.xml",
+    "source_type": "rss",
+    "authority_weight": 9,
+    "source_tags": [
+      "ia",
+      "tecnologia",
+      "modelos"
+    ],
+    "domain": "openai.com",
+    "status": "review",
+    "score": 13.7,
+    "reasons": [
+      "keyword_hits:ai,modelo,model",
+      "preferred_domain",
+      "authority:9",
+      "recent:0d"
+    ]
+  },
+  {
+    "id": "a5b431f4bd321fada920771a4510dc9c83819d51c0e36c6d13e8cdb0f381f087",
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+    "published": "Tue, 15 Dec 2026 08:00:00 GMT",
+    "source_name": "OpenAI Blog",
+    "source_url": "https://openai.com/news/rss.xml",
+    "source_type": "rss",
+    "authority_weight": 9,
+    "source_tags": [
+      "ia",
+      "tecnologia",
+      "modelos"
+    ],
+    "domain": "openai.com",
+    "status": "review",
+    "score": 13.7,
+    "reasons": [
+      "keyword_hits:ai,modelo,model",
+      "preferred_domain",
+      "authority:9",
+      "recent:0d"
+    ]
+  },
+  {
+    "id": "1ac783f54bdbd1c544494c8d806de433e9f9942a21354e460db11b8a773cb3b8",
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "link": "https://openai.com/index/enterprise-ai-in-2027",
+    "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+    "published": "Tue, 15 Dec 2026 06:00:00 GMT",
+    "source_name": "OpenAI Blog",
+    "source_url": "https://openai.com/news/rss.xml",
+    "source_type": "rss",
+    "authority_weight": 9,
+    "source_tags": [
+      "ia",
+      "tecnologia",
+      "modelos"
+    ],
+    "domain": "openai.com",
+    "status": "review",
+    "score": 13.7,
+    "reasons": [
+      "keyword_hits:ai,modelo,model",
+      "preferred_domain",
+      "authority:9",
+      "recent:0d"
+    ]
+  },
+  {
+    "id": "540a1c53f59cc2a699e2f6fff9c45d0b06952f136bc611c98efff1361def737a",
+    "title": "The Download: Teaching robots to move and the AI clone economy",
+    "link": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Robotics Today’s robots are&#8230;",
+    "published": "Tue, 15 Dec 2026 13:10:00 +0000",
+    "source_name": "MIT Technology Review",
+    "source_url": "https://www.technologyreview.com/feed/",
+    "source_type": "rss",
+    "authority_weight": 8,
+    "source_tags": [
+      "tecnologia",
+      "innovacion"
+    ],
+    "domain": "www.technologyreview.com",
+    "status": "review",
+    "score": 6.4,
+    "reasons": [
+      "keyword_hits:ai",
+      "authority:8",
+      "recent:0d"
+    ]
+  },
+  {
+    "id": "6407aedff409dee1608822e82a2df057c2fcab62abdb73b13e7d688b234608c4",
+    "title": "AI taught robots to think. Now they need to learn to move.",
+    "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+    "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at&#8230;",
+    "published": "Tue, 15 Dec 2026 08:24:23 +0000",
+    "source_name": "MIT Technology Review",
+    "source_url": "https://www.technologyreview.com/feed/",
+    "source_type": "rss",
+    "authority_weight": 8,
+    "source_tags": [
+      "tecnologia",
+      "innovacion"
+    ],
+    "domain": "www.technologyreview.com",
+    "status": "review",
+    "score": 6.4,
+    "reasons": [
+      "keyword_hits:ai",
+      "authority:8",
+      "recent:0d"
+    ]
+  },
+  {
+    "id": "174e76ef0be3081531c0598fb00de2f19c2ac322dc20724db3a33d0bb1991d85",
+    "title": "Data science workflows with ChatGPT",
+    "link": "https://openai.com/academy/chatgpt-work/how-data-science-teams-use-codex",
+    "summary": "Learn practical ChatGPT workflows for root-cause briefs, KPI memos, scoped analyses, and dashboard specifications.",
+    "published": "Tue, 14 Jul 2026 00:00:00 GMT",
+    "source_name": "OpenAI Blog",
+    "source_url": "https://openai.com/news/rss.xml",
+    "source_type": "rss",
+    "authority_weight": 9,
+    "source_tags": [
+      "ia",
+      "tecnologia",
+      "modelos"
+    ],
+    "domain": "openai.com",
+    "status": "review",
+    "score": 5.699999999999999,
+    "reasons": [
+      "keyword_hits:modelo,model",
+      "preferred_domain",
+      "authority:9",
+      "old:154d",
+      "duplicate"
+    ]
+  },
+  {
+    "id": "9485fbffdd98d759d34dc73a17cfa88995592a2d4a3c41c6c35e021bb8fbef37",
+    "title": "Sales workflows with ChatGPT",
+    "link": "https://openai.com/academy/chatgpt-work/how-sales-teams-use-codex",
+    "summary": "Learn practical ChatGPT workflows for pipeline briefs, meeting prep, account plans, forecast reviews, and deal diagnosis.",
+    "published": "Tue, 14 Jul 2026 00:00:00 GMT",
+    "source_name": "OpenAI Blog",
+    "source_url": "https://openai.com/news/rss.xml",
+    "source_type": "rss",
+    "authority_weight": 9,
+    "source_tags": [
+      "ia",
+      "tecnologia",
+      "modelos"
+    ],
+    "domain": "openai.com",
+    "status": "review",
+    "score": 5.699999999999999,
+    "reasons": [
+      "keyword_hits:modelo,model",
+      "preferred_domain",
+      "authority:9",
+      "old:154d",
+      "duplicate"
+    ]
+  },
+  {
+    "id": "a16bcc5bf244d093eb6134808f10e5d98a7d685ab53638550e6bd414313841a5",
+    "title": "Operations workflows with ChatGPT",
+    "link": "https://openai.com/academy/chatgpt-work/how-business-operations-teams-use-codex",
+    "summary": "Learn practical ChatGPT workflows for initiative briefs, strategy updates, decision packets, and progress reporting.",
+    "published": "Fri, 15 May 2026 00:00:00 GMT",
+    "source_name": "OpenAI Blog",
+    "source_url": "https://openai.com/news/rss.xml",
+    "source_type": "rss",
+    "authority_weight": 9,
+    "source_tags": [
+      "ia",
+      "tecnologia",
+      "modelos"
+    ],
+    "domain": "openai.com",
+    "status": "review",
+    "score": 5.699999999999999,
+    "reasons": [
+      "keyword_hits:modelo,model",
+      "preferred_domain",
+      "authority:9",
+      "old:214d",
+      "duplicate"
+    ]
   }
 ]

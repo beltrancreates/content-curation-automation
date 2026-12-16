@@ -1,10 +1,127 @@
 # Curación de contenidos
 
-_Actualizado: 2026-12-15 03:03 UTC_
+_Actualizado: 2026-12-16 02:44 UTC_
 
 ## Selección priorizada
 
-### 1. The AI clone economy
+### 1. Operations workflows with ChatGPT
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Fri, 15 May 2026 00:00:00 GMT
+- **Score:** 5.699999999999999
+- **Razones:** keyword_hits:modelo,model, preferred_domain, authority:9, old:214d, duplicate
+- **Enlace:** https://openai.com/academy/chatgpt-work/how-business-operations-teams-use-codex
+
+Learn practical ChatGPT workflows for initiative briefs, strategy updates, decision packets, and progress reporting.
+
+---
+
+### 2. Sales workflows with ChatGPT
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Tue, 14 Jul 2026 00:00:00 GMT
+- **Score:** 5.699999999999999
+- **Razones:** keyword_hits:modelo,model, preferred_domain, authority:9, old:154d, duplicate
+- **Enlace:** https://openai.com/academy/chatgpt-work/how-sales-teams-use-codex
+
+Learn practical ChatGPT workflows for pipeline briefs, meeting prep, account plans, forecast reviews, and deal diagnosis.
+
+---
+
+### 3. Data science workflows with ChatGPT
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Tue, 14 Jul 2026 00:00:00 GMT
+- **Score:** 5.699999999999999
+- **Razones:** keyword_hits:modelo,model, preferred_domain, authority:9, old:154d, duplicate
+- **Enlace:** https://openai.com/academy/chatgpt-work/how-data-science-teams-use-codex
+
+Learn practical ChatGPT workflows for root-cause briefs, KPI memos, scoped analyses, and dashboard specifications.
+
+---
+
+### 4. AI taught robots to think. Now they need to learn to move.
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Tue, 15 Dec 2026 08:24:23 +0000
+- **Score:** 6.4
+- **Razones:** keyword_hits:ai, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/
+
+Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at&#8230;
+
+---
+
+### 5. The Download: Teaching robots to move and the AI clone economy
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Tue, 15 Dec 2026 13:10:00 +0000
+- **Score:** 6.4
+- **Razones:** keyword_hits:ai, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/
+
+This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Robotics Today’s robots are&#8230;
+
+---
+
+### 6. AI use is accelerating. So is the gap between companies.
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Tue, 15 Dec 2026 06:00:00 GMT
+- **Score:** 13.7
+- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:0d
+- **Enlace:** https://openai.com/index/enterprise-ai-in-2027
+
+Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.
+
+---
+
+### 7. How Meesho lets AI clear low-risk pull requests
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Tue, 15 Dec 2026 08:00:00 GMT
+- **Score:** 13.7
+- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:0d
+- **Enlace:** https://openai.com/business/customer-stories/meesho-code-review-codex
+
+Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.
+
+---
+
+### 8. Dynamic Weird Machine Programming
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Tue, 15 Dec 2026 18:00:00 GMT
+- **Score:** 13.7
+- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:0d
+- **Enlace:** https://openai.com/index/dynamic-weird-machine-programming
+
+OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.
+
+---
+
+### 9. The judgement bubble
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Tue, 15 Dec 2026 18:00:00 GMT
+- **Score:** 13.7
+- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:0d
+- **Enlace:** https://openai.com/index/the-judgement-bubble
+
+Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.
+
+---
+
+### 10. The AI clone economy
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -17,7 +134,7 @@ This story originally appeared in The Algorithm, our weekly newsletter on AI. To
 
 ---
 
-### 2. Everyday work with ChatGPT
+### 11. Everyday work with ChatGPT
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -30,7 +147,7 @@ Learn practical ChatGPT workflows for recurring tasks, updates, research, planni
 
 ---
 
-### 3. The Download: AI clones of doctors and not-quite-breakthroughs
+### 12. The Download: AI clones of doctors and not-quite-breakthroughs
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -43,7 +160,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 4. At CodeRabbit, a designer turns ideas into software with Codex
+### 13. At CodeRabbit, a designer turns ideas into software with Codex
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -56,7 +173,7 @@ From her first pull request to an animation that customers love, Isabella Wang u
 
 ---
 
-### 5. How teams across MIXI build software with Codex
+### 14. How teams across MIXI build software with Codex
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -69,7 +186,7 @@ MIXI uses Codex to test mobile games and build tools across teams. One employee 
 
 ---
 
-### 6. Meet Skydive
+### 15. Meet Skydive
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -82,7 +199,7 @@ Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voi
 
 ---
 
-### 7. Ollive AI keeps agents in check with the Decisions API and Codex
+### 16. Ollive AI keeps agents in check with the Decisions API and Codex
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -95,7 +212,7 @@ Ollive AI is building an insurance layer for AI liability using the Decisions AP
 
 ---
 
-### 8. OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”
+### 17. OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -108,7 +225,7 @@ Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. 
 
 ---
 
-### 9. Preserving human understanding in the age of superintelligence
+### 18. Preserving human understanding in the age of superintelligence
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -121,7 +238,7 @@ OpenAI outlines how it plans to keep AI research under human direction and why i
 
 ---
 
-### 10. Is insurance the answer?
+### 19. Is insurance the answer?
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -134,7 +251,7 @@ Dean Ball explores how insurers could use independent assessments to price the r
 
 ---
 
-### 11. AI is infiltrating IVF. We don’t know if it’s actually helping.
+### 20. AI is infiltrating IVF. We don’t know if it’s actually helping.
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -144,122 +261,5 @@ Dean Ball explores how insurers could use independent assessments to price the r
 - **Enlace:** https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/
 
 Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI and automation—whether to screen sperm, analyze eggs, aid&#8230;
-
----
-
-### 12. The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Fri, 11 Dec 2026 13:10:00 +0000
-- **Score:** 8.4
-- **Razones:** keyword_hits:artificial intelligence,ai, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/
-
-This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to help people have babies.&#160; That’s the hope of&#8230;
-
----
-
-### 13. The silent consensus
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Wed, 18 Nov 2026 10:00:00 GMT
-- **Score:** 9.7
-- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:23d, duplicate
-- **Enlace:** https://openai.com/index/the-silent-consensus
-
-Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions.
-
----
-
-### 14. How Mozilla used GPT-6 Cyber to find 146 Firefox bugs
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Fri, 11 Dec 2026 00:00:00 GMT
-- **Score:** 11.7
-- **Razones:** keyword_hits:modelo,model, preferred_domain, authority:9, recent:1d
-- **Enlace:** https://openai.com/business/customer-stories/mozilla-firefox-security
-
-Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.
-
----
-
-### 15. Introducing GPT‑6.3 Astra
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Fri, 11 Dec 2026 19:00:00 GMT
-- **Score:** 11.7
-- **Razones:** keyword_hits:modelo,model, preferred_domain, authority:9, recent:0d
-- **Enlace:** https://openai.com/index/introducing-gpt-6-3-astra
-
-We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.
-
----
-
-### 16. The Download: An AI doomsday forecast and the end of gas stations
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Thu, 10 Dec 2026 13:10:00 +0000
-- **Score:** 6.4
-- **Razones:** keyword_hits:ai, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/
-
-This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project released “AI 2027,” an influential report that attempted to predict,&#8230;
-
----
-
-### 17. The EV transition is coming. What happens to gas stations?
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Thu, 10 Dec 2026 11:00:00 +0000
-- **Score:** 8.4
-- **Razones:** keyword_hits:ai,research, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/
-
-Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly won’t need all the gas stations we have in operation today. As researchers found in a new study, we’ll probably be&#8230;
-
----
-
-### 18. Reconstructing molecular structures with AI
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Thu, 10 Dec 2026 08:00:00 GMT
-- **Score:** 13.7
-- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:0d
-- **Enlace:** https://openai.com/index/reconstructing-molecular-structures-with-ai
-
-OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.
-
----
-
-### 19. Additional privacy information for Australian users
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Thu, 10 Dec 2026 12:00:00 GMT
-- **Score:** 13.7
-- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:0d
-- **Enlace:** https://openai.com/policies/au-privacy-information
-
-Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.
-
----
-
-### 20. Honoring human rights defenders
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Thu, 10 Dec 2026 14:00:00 GMT
-- **Score:** 13.7
-- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:0d
-- **Enlace:** https://openai.com/index/honoring-human-rights-defenders
-
-On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.
 
 ---
