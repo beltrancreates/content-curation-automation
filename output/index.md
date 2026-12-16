@@ -1,10 +1,88 @@
 # Curación de contenidos
 
-_Actualizado: 2026-12-16 02:44 UTC_
+_Actualizado: 2026-12-16 17:44 UTC_
 
 ## Selección priorizada
 
-### 1. Operations workflows with ChatGPT
+### 1. Introducing AI @ Work
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Wed, 16 Dec 2026 10:00:00 +0000
+- **Score:** 6.4
+- **Razones:** keyword_hits:ai, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/
+
+For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is having&#8230;
+
+---
+
+### 2. Modernizing enterprise infrastructure for AI
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Wed, 16 Dec 2026 13:30:00 +0000
+- **Score:** 6.4
+- **Razones:** keyword_hits:ai, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/
+
+For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping&#8230;
+
+---
+
+### 3. The Download: The internet’s bot takeover and introducing AI @ Work
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Wed, 16 Dec 2026 14:10:00 +0000
+- **Score:** 6.4
+- **Razones:** keyword_hits:ai, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/
+
+This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confirms it.&#160; The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because&#8230;
+
+---
+
+### 4. Making data security an advantage in the AI era
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Wed, 16 Dec 2026 13:00:00 +0000
+- **Score:** 10.4
+- **Razones:** keyword_hits:artificial intelligence,ai,model, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/
+
+From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.&#8230;
+
+---
+
+### 5. How Brex is testing Daybreak to speed up security reviews
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Wed, 16 Dec 2026 00:00:00 GMT
+- **Score:** 11.7
+- **Razones:** keyword_hits:modelo,model, preferred_domain, authority:9, recent:0d
+- **Enlace:** https://openai.com/business/customer-stories/brex-daybreak-security-reviews
+
+Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.
+
+---
+
+### 6. How Deutsche Telekom turns conversation into connection
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Wed, 16 Dec 2026 00:00:00 GMT
+- **Score:** 13.7
+- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:0d
+- **Enlace:** https://openai.com/business/customer-stories/deutsche-telekom-iaw
+
+Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.
+
+---
+
+### 7. Operations workflows with ChatGPT
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -17,7 +95,7 @@ Learn practical ChatGPT workflows for initiative briefs, strategy updates, decis
 
 ---
 
-### 2. Sales workflows with ChatGPT
+### 8. Sales workflows with ChatGPT
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -30,7 +108,7 @@ Learn practical ChatGPT workflows for pipeline briefs, meeting prep, account pla
 
 ---
 
-### 3. Data science workflows with ChatGPT
+### 9. Data science workflows with ChatGPT
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -43,7 +121,7 @@ Learn practical ChatGPT workflows for root-cause briefs, KPI memos, scoped analy
 
 ---
 
-### 4. AI taught robots to think. Now they need to learn to move.
+### 10. AI taught robots to think. Now they need to learn to move.
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -56,7 +134,7 @@ Today’s robots are great at planning, but they fail to execute these plans rel
 
 ---
 
-### 5. The Download: Teaching robots to move and the AI clone economy
+### 11. The Download: Teaching robots to move and the AI clone economy
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -69,7 +147,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 6. AI use is accelerating. So is the gap between companies.
+### 12. AI use is accelerating. So is the gap between companies.
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -82,7 +160,7 @@ Enterprise AI use more than doubled in 2026, and agents spread across industries
 
 ---
 
-### 7. How Meesho lets AI clear low-risk pull requests
+### 13. How Meesho lets AI clear low-risk pull requests
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -95,7 +173,7 @@ Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks
 
 ---
 
-### 8. Dynamic Weird Machine Programming
+### 14. Dynamic Weird Machine Programming
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -108,7 +186,7 @@ OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX
 
 ---
 
-### 9. The judgement bubble
+### 15. The judgement bubble
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -121,7 +199,7 @@ Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leav
 
 ---
 
-### 10. The AI clone economy
+### 16. The AI clone economy
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -134,7 +212,7 @@ This story originally appeared in The Algorithm, our weekly newsletter on AI. To
 
 ---
 
-### 11. Everyday work with ChatGPT
+### 17. Everyday work with ChatGPT
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -147,7 +225,7 @@ Learn practical ChatGPT workflows for recurring tasks, updates, research, planni
 
 ---
 
-### 12. The Download: AI clones of doctors and not-quite-breakthroughs
+### 18. The Download: AI clones of doctors and not-quite-breakthroughs
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -160,7 +238,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 13. At CodeRabbit, a designer turns ideas into software with Codex
+### 19. At CodeRabbit, a designer turns ideas into software with Codex
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -173,7 +251,7 @@ From her first pull request to an animation that customers love, Isabella Wang u
 
 ---
 
-### 14. How teams across MIXI build software with Codex
+### 20. How teams across MIXI build software with Codex
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -183,83 +261,5 @@ From her first pull request to an animation that customers love, Isabella Wang u
 - **Enlace:** https://openai.com/business/customer-stories/mixi-codex
 
 MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.
-
----
-
-### 15. Meet Skydive
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Mon, 14 Dec 2026 18:00:00 GMT
-- **Score:** 11.7
-- **Razones:** keyword_hits:modelo,model, preferred_domain, authority:9, recent:0d
-- **Enlace:** https://openai.com/index/meet-skydive
-
-Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.
-
----
-
-### 16. Ollive AI keeps agents in check with the Decisions API and Codex
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Mon, 14 Dec 2026 00:00:00 GMT
-- **Score:** 13.7
-- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:1d
-- **Enlace:** https://openai.com/business/customer-stories/ollive-ai-decisions-api
-
-Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.
-
----
-
-### 17. OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Mon, 14 Dec 2026 20:00:00 GMT
-- **Score:** 13.7
-- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:0d
-- **Enlace:** https://openai.com/index/norad-tracks-santa-2026
-
-Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.
-
----
-
-### 18. Preserving human understanding in the age of superintelligence
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Mon, 14 Dec 2026 12:00:00 GMT
-- **Score:** 15.7
-- **Razones:** keyword_hits:ai,modelo,model,research, preferred_domain, authority:9, recent:0d
-- **Enlace:** https://openai.com/index/preserving-human-understanding
-
-OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.
-
----
-
-### 19. Is insurance the answer?
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Mon, 14 Dec 2026 18:00:00 GMT
-- **Score:** 15.7
-- **Razones:** keyword_hits:ai,modelo,model,research, preferred_domain, authority:9, recent:0d
-- **Enlace:** https://openai.com/index/is-insurance-the-answer
-
-Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.
-
----
-
-### 20. AI is infiltrating IVF. We don’t know if it’s actually helping.
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Fri, 11 Dec 2026 10:00:00 +0000
-- **Score:** 8.4
-- **Razones:** keyword_hits:artificial intelligence,ai, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/
-
-Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI and automation—whether to screen sperm, analyze eggs, aid&#8230;
 
 ---
