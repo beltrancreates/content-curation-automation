@@ -1,10 +1,62 @@
 # Curación de contenidos
 
-_Actualizado: 2026-12-16 17:44 UTC_
+_Actualizado: 2026-12-17 13:55 UTC_
 
 ## Selección priorizada
 
-### 1. Introducing AI @ Work
+### 1. These 10 charts show what changed in AI in 2026
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Thu, 17 Dec 2026 09:40:09 +0000
+- **Score:** 6.4
+- **Razones:** keyword_hits:ai, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/
+
+It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to&#8230;
+
+---
+
+### 2. The Download: AI’s year in 10 charts and China’s grip on rare earths
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Thu, 17 Dec 2026 13:10:00 +0000
+- **Score:** 6.4
+- **Razones:** keyword_hits:ai, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/
+
+This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some&#8230;
+
+---
+
+### 3. Why is the world so worried about China’s control of rare earths?
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Thu, 17 Dec 2026 11:00:00 +0000
+- **Score:** 8.4
+- **Razones:** keyword_hits:artificial intelligence,ai, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/
+
+Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you have that on your 2026 bingo card? (Lanthanides&#8230;
+
+---
+
+### 4. PerfectTed is making AI everyone’s advantage
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Thu, 17 Dec 2026 00:00:00 GMT
+- **Score:** 13.7
+- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:0d
+- **Enlace:** https://openai.com/business/customer-stories/perfectted
+
+<p>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.</p>
+
+---
+
+### 5. Introducing AI @ Work
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -17,7 +69,7 @@ For more than 125 years, we’ve been writing about the ways technology is chang
 
 ---
 
-### 2. Modernizing enterprise infrastructure for AI
+### 6. Modernizing enterprise infrastructure for AI
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -30,7 +82,7 @@ For 15 years, cloud-first was the prevailing approach for enterprise IT. The pre
 
 ---
 
-### 3. The Download: The internet’s bot takeover and introducing AI @ Work
+### 7. The Download: The internet’s bot takeover and introducing AI @ Work
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -43,7 +95,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 4. Making data security an advantage in the AI era
+### 8. Making data security an advantage in the AI era
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -56,7 +108,7 @@ From accelerating analytics to training more capable models, artificial intellig
 
 ---
 
-### 5. How Brex is testing Daybreak to speed up security reviews
+### 9. How Brex is testing Daybreak to speed up security reviews
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -69,7 +121,7 @@ Brex is testing Daybreak in application security. Its Head of Trust shares what 
 
 ---
 
-### 6. How Deutsche Telekom turns conversation into connection
+### 10. How Deutsche Telekom turns conversation into connection
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -82,7 +134,7 @@ Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI
 
 ---
 
-### 7. Operations workflows with ChatGPT
+### 11. Operations workflows with ChatGPT
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -95,7 +147,7 @@ Learn practical ChatGPT workflows for initiative briefs, strategy updates, decis
 
 ---
 
-### 8. Sales workflows with ChatGPT
+### 12. Sales workflows with ChatGPT
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -108,7 +160,7 @@ Learn practical ChatGPT workflows for pipeline briefs, meeting prep, account pla
 
 ---
 
-### 9. Data science workflows with ChatGPT
+### 13. Data science workflows with ChatGPT
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -121,7 +173,7 @@ Learn practical ChatGPT workflows for root-cause briefs, KPI memos, scoped analy
 
 ---
 
-### 10. AI taught robots to think. Now they need to learn to move.
+### 14. AI taught robots to think. Now they need to learn to move.
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -134,7 +186,7 @@ Today’s robots are great at planning, but they fail to execute these plans rel
 
 ---
 
-### 11. The Download: Teaching robots to move and the AI clone economy
+### 15. The Download: Teaching robots to move and the AI clone economy
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -147,7 +199,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 12. AI use is accelerating. So is the gap between companies.
+### 16. AI use is accelerating. So is the gap between companies.
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -160,7 +212,7 @@ Enterprise AI use more than doubled in 2026, and agents spread across industries
 
 ---
 
-### 13. How Meesho lets AI clear low-risk pull requests
+### 17. How Meesho lets AI clear low-risk pull requests
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -173,7 +225,7 @@ Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks
 
 ---
 
-### 14. Dynamic Weird Machine Programming
+### 18. Dynamic Weird Machine Programming
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -186,7 +238,7 @@ OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX
 
 ---
 
-### 15. The judgement bubble
+### 19. The judgement bubble
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -199,7 +251,7 @@ Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leav
 
 ---
 
-### 16. The AI clone economy
+### 20. The AI clone economy
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -209,57 +261,5 @@ Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leav
 - **Enlace:** https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/
 
 This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was&#8230;
-
----
-
-### 17. Everyday work with ChatGPT
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Thu, 23 Apr 2026 10:00:00 GMT
-- **Score:** 7.699999999999999
-- **Razones:** keyword_hits:modelo,model,research, preferred_domain, authority:9, old:235d, duplicate
-- **Enlace:** https://openai.com/academy/how-to-use-chatgpt-work-for-everyday-tasks
-
-Learn practical ChatGPT workflows for recurring tasks, updates, research, planning, and team operations.
-
----
-
-### 18. The Download: AI clones of doctors and not-quite-breakthroughs
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Mon, 14 Dec 2026 13:10:00 +0000
-- **Score:** 8.4
-- **Razones:** keyword_hits:ai,research, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/
-
-This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. But a wave of startups is&#8230;
-
----
-
-### 19. At CodeRabbit, a designer turns ideas into software with Codex
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Mon, 14 Dec 2026 00:00:00 GMT
-- **Score:** 11.7
-- **Razones:** keyword_hits:modelo,model, preferred_domain, authority:9, recent:1d
-- **Enlace:** https://openai.com/business/customer-stories/coderabbit-design-production-codex
-
-From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.
-
----
-
-### 20. How teams across MIXI build software with Codex
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Mon, 14 Dec 2026 00:00:00 GMT
-- **Score:** 11.7
-- **Razones:** keyword_hits:modelo,model, preferred_domain, authority:9, recent:1d
-- **Enlace:** https://openai.com/business/customer-stories/mixi-codex
-
-MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.
 
 ---
