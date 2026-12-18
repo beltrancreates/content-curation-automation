@@ -1,10 +1,62 @@
 # Curación de contenidos
 
-_Actualizado: 2026-12-17 13:55 UTC_
+_Actualizado: 2026-12-18 13:33 UTC_
 
 ## Selección priorizada
 
-### 1. These 10 charts show what changed in AI in 2026
+### 1. The shocking methane math of the data center boom
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Fri, 18 Dec 2026 10:00:00 +0000
+- **Score:** 6.4
+- **Razones:** keyword_hits:ai, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/
+
+In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to power&#8230;
+
+---
+
+### 2. Why people aren’t always onboard with longevity research
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Fri, 18 Dec 2026 10:00:00 +0000
+- **Score:** 6.4
+- **Razones:** keyword_hits:research, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/
+
+Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’ll&#8230;
+
+---
+
+### 3. The Download: Changing Hollywood’s longevity narrative
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Fri, 18 Dec 2026 13:10:00 +0000
+- **Score:** 6.4
+- **Razones:** keyword_hits:ai, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/
+
+This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths&#8230;
+
+---
+
+### 4. Global post-election report
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Thu, 17 Dec 2026 17:00:00 GMT
+- **Score:** 13.7
+- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:0d
+- **Enlace:** https://openai.com/index/global-post-election-report
+
+<p>OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.</p>
+
+---
+
+### 5. These 10 charts show what changed in AI in 2026
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -17,7 +69,7 @@ It’s been a crazy year for AI.&#160; The technology is being used to launch ma
 
 ---
 
-### 2. The Download: AI’s year in 10 charts and China’s grip on rare earths
+### 6. The Download: AI’s year in 10 charts and China’s grip on rare earths
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -30,7 +82,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 3. Why is the world so worried about China’s control of rare earths?
+### 7. Why is the world so worried about China’s control of rare earths?
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -43,7 +95,7 @@ Leaders from the world’s largest economies met this week at the G20 summit, wh
 
 ---
 
-### 4. PerfectTed is making AI everyone’s advantage
+### 8. PerfectTed is making AI everyone’s advantage
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -56,7 +108,7 @@ Leaders from the world’s largest economies met this week at the G20 summit, wh
 
 ---
 
-### 5. Introducing AI @ Work
+### 9. Introducing AI @ Work
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -69,7 +121,7 @@ For more than 125 years, we’ve been writing about the ways technology is chang
 
 ---
 
-### 6. Modernizing enterprise infrastructure for AI
+### 10. Modernizing enterprise infrastructure for AI
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -82,7 +134,7 @@ For 15 years, cloud-first was the prevailing approach for enterprise IT. The pre
 
 ---
 
-### 7. The Download: The internet’s bot takeover and introducing AI @ Work
+### 11. The Download: The internet’s bot takeover and introducing AI @ Work
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -95,7 +147,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 8. Making data security an advantage in the AI era
+### 12. Making data security an advantage in the AI era
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -108,7 +160,7 @@ From accelerating analytics to training more capable models, artificial intellig
 
 ---
 
-### 9. How Brex is testing Daybreak to speed up security reviews
+### 13. How Brex is testing Daybreak to speed up security reviews
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -121,7 +173,7 @@ Brex is testing Daybreak in application security. Its Head of Trust shares what 
 
 ---
 
-### 10. How Deutsche Telekom turns conversation into connection
+### 14. How Deutsche Telekom turns conversation into connection
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -134,7 +186,7 @@ Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI
 
 ---
 
-### 11. Operations workflows with ChatGPT
+### 15. Operations workflows with ChatGPT
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -147,7 +199,7 @@ Learn practical ChatGPT workflows for initiative briefs, strategy updates, decis
 
 ---
 
-### 12. Sales workflows with ChatGPT
+### 16. Sales workflows with ChatGPT
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -160,7 +212,7 @@ Learn practical ChatGPT workflows for pipeline briefs, meeting prep, account pla
 
 ---
 
-### 13. Data science workflows with ChatGPT
+### 17. Data science workflows with ChatGPT
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -173,7 +225,7 @@ Learn practical ChatGPT workflows for root-cause briefs, KPI memos, scoped analy
 
 ---
 
-### 14. AI taught robots to think. Now they need to learn to move.
+### 18. AI taught robots to think. Now they need to learn to move.
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -186,7 +238,7 @@ Today’s robots are great at planning, but they fail to execute these plans rel
 
 ---
 
-### 15. The Download: Teaching robots to move and the AI clone economy
+### 19. The Download: Teaching robots to move and the AI clone economy
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -199,7 +251,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 16. AI use is accelerating. So is the gap between companies.
+### 20. AI use is accelerating. So is the gap between companies.
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -209,57 +261,5 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 - **Enlace:** https://openai.com/index/enterprise-ai-in-2027
 
 Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.
-
----
-
-### 17. How Meesho lets AI clear low-risk pull requests
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Tue, 15 Dec 2026 08:00:00 GMT
-- **Score:** 13.7
-- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:0d
-- **Enlace:** https://openai.com/business/customer-stories/meesho-code-review-codex
-
-Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.
-
----
-
-### 18. Dynamic Weird Machine Programming
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Tue, 15 Dec 2026 18:00:00 GMT
-- **Score:** 13.7
-- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:0d
-- **Enlace:** https://openai.com/index/dynamic-weird-machine-programming
-
-OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.
-
----
-
-### 19. The judgement bubble
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Tue, 15 Dec 2026 18:00:00 GMT
-- **Score:** 13.7
-- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:0d
-- **Enlace:** https://openai.com/index/the-judgement-bubble
-
-Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.
-
----
-
-### 20. The AI clone economy
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Mon, 14 Dec 2026 18:07:49 +0000
-- **Score:** 6.4
-- **Razones:** keyword_hits:ai, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/
-
-This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was&#8230;
 
 ---
