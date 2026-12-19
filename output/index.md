@@ -1,10 +1,101 @@
 # Curación de contenidos
 
-_Actualizado: 2026-12-18 13:33 UTC_
+_Actualizado: 2026-12-19 12:54 UTC_
 
 ## Selección priorizada
 
-### 1. The shocking methane math of the data center boom
+### 1. From better models to faster inference with Etched
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Fri, 18 Dec 2026 00:00:00 GMT
+- **Score:** 13.7
+- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:1d
+- **Enlace:** https://openai.com/index/faster-inference-with-etched
+
+<p>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</p>
+
+---
+
+### 2. Qodo reviews code 1.5x as fast with 50% fewer tokens
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Fri, 18 Dec 2026 00:00:00 GMT
+- **Score:** 13.7
+- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:1d
+- **Enlace:** https://openai.com/business/customer-stories/qodo
+
+<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>
+
+---
+
+### 3. How a small wealth firm puts ChatGPT, Codex, and dots to work
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Fri, 18 Dec 2026 00:00:00 GMT
+- **Score:** 13.7
+- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:1d
+- **Enlace:** https://openai.com/business/customer-stories/abundance-wealth-counselors
+
+<p>Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.</p>
+
+---
+
+### 4. Introducing GPT-Live-1.2 with full-duplex video
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Fri, 18 Dec 2026 08:00:00 GMT
+- **Score:** 13.7
+- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:1d
+- **Enlace:** https://openai.com/index/introducing-gpt-live-1-2
+
+<p>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</p>
+
+---
+
+### 5. How we built Intelligent UI in ChatGPT
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Fri, 18 Dec 2026 08:00:00 GMT
+- **Score:** 13.7
+- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:1d
+- **Enlace:** https://openai.com/index/how-we-built-intelligent-ui
+
+<p>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</p>
+
+---
+
+### 6. Market beyond your means
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Fri, 18 Dec 2026 00:00:00 GMT
+- **Score:** 15.7
+- **Razones:** keyword_hits:ai,modelo,model,research, preferred_domain, authority:9, recent:1d
+- **Enlace:** https://openai.com/index/market-beyond-your-means
+
+<p>Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.</p>
+
+---
+
+### 7. Staying in the loop: Measuring human oversight of agent-mediated AI research
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Fri, 18 Dec 2026 11:30:00 GMT
+- **Score:** 15.7
+- **Razones:** keyword_hits:ai,modelo,model,research, preferred_domain, authority:9, recent:1d
+- **Enlace:** https://openai.com/index/human-oversight-of-ai-research
+
+<p>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</p>
+
+---
+
+### 8. The shocking methane math of the data center boom
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -17,7 +108,7 @@ In the race to secure AI computing power, some of the biggest tech companies are
 
 ---
 
-### 2. Why people aren’t always onboard with longevity research
+### 9. Why people aren’t always onboard with longevity research
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -30,7 +121,7 @@ Picture the scene: A woman becomes acutely aware of the toll that aging is takin
 
 ---
 
-### 3. The Download: Changing Hollywood’s longevity narrative
+### 10. The Download: Changing Hollywood’s longevity narrative
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -43,7 +134,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 4. Global post-election report
+### 11. Global post-election report
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -56,7 +147,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 5. These 10 charts show what changed in AI in 2026
+### 12. These 10 charts show what changed in AI in 2026
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -69,7 +160,7 @@ It’s been a crazy year for AI.&#160; The technology is being used to launch ma
 
 ---
 
-### 6. The Download: AI’s year in 10 charts and China’s grip on rare earths
+### 13. The Download: AI’s year in 10 charts and China’s grip on rare earths
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -82,7 +173,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 7. Why is the world so worried about China’s control of rare earths?
+### 14. Why is the world so worried about China’s control of rare earths?
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -95,7 +186,7 @@ Leaders from the world’s largest economies met this week at the G20 summit, wh
 
 ---
 
-### 8. PerfectTed is making AI everyone’s advantage
+### 15. PerfectTed is making AI everyone’s advantage
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -108,7 +199,7 @@ Leaders from the world’s largest economies met this week at the G20 summit, wh
 
 ---
 
-### 9. Introducing AI @ Work
+### 16. Introducing AI @ Work
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -121,7 +212,7 @@ For more than 125 years, we’ve been writing about the ways technology is chang
 
 ---
 
-### 10. Modernizing enterprise infrastructure for AI
+### 17. Modernizing enterprise infrastructure for AI
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -134,7 +225,7 @@ For 15 years, cloud-first was the prevailing approach for enterprise IT. The pre
 
 ---
 
-### 11. The Download: The internet’s bot takeover and introducing AI @ Work
+### 18. The Download: The internet’s bot takeover and introducing AI @ Work
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -147,7 +238,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 12. Making data security an advantage in the AI era
+### 19. Making data security an advantage in the AI era
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -160,7 +251,7 @@ From accelerating analytics to training more capable models, artificial intellig
 
 ---
 
-### 13. How Brex is testing Daybreak to speed up security reviews
+### 20. How Brex is testing Daybreak to speed up security reviews
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -170,96 +261,5 @@ From accelerating analytics to training more capable models, artificial intellig
 - **Enlace:** https://openai.com/business/customer-stories/brex-daybreak-security-reviews
 
 Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.
-
----
-
-### 14. How Deutsche Telekom turns conversation into connection
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Wed, 16 Dec 2026 00:00:00 GMT
-- **Score:** 13.7
-- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:0d
-- **Enlace:** https://openai.com/business/customer-stories/deutsche-telekom-iaw
-
-Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.
-
----
-
-### 15. Operations workflows with ChatGPT
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Fri, 15 May 2026 00:00:00 GMT
-- **Score:** 5.699999999999999
-- **Razones:** keyword_hits:modelo,model, preferred_domain, authority:9, old:214d, duplicate
-- **Enlace:** https://openai.com/academy/chatgpt-work/how-business-operations-teams-use-codex
-
-Learn practical ChatGPT workflows for initiative briefs, strategy updates, decision packets, and progress reporting.
-
----
-
-### 16. Sales workflows with ChatGPT
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Tue, 14 Jul 2026 00:00:00 GMT
-- **Score:** 5.699999999999999
-- **Razones:** keyword_hits:modelo,model, preferred_domain, authority:9, old:154d, duplicate
-- **Enlace:** https://openai.com/academy/chatgpt-work/how-sales-teams-use-codex
-
-Learn practical ChatGPT workflows for pipeline briefs, meeting prep, account plans, forecast reviews, and deal diagnosis.
-
----
-
-### 17. Data science workflows with ChatGPT
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Tue, 14 Jul 2026 00:00:00 GMT
-- **Score:** 5.699999999999999
-- **Razones:** keyword_hits:modelo,model, preferred_domain, authority:9, old:154d, duplicate
-- **Enlace:** https://openai.com/academy/chatgpt-work/how-data-science-teams-use-codex
-
-Learn practical ChatGPT workflows for root-cause briefs, KPI memos, scoped analyses, and dashboard specifications.
-
----
-
-### 18. AI taught robots to think. Now they need to learn to move.
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Tue, 15 Dec 2026 08:24:23 +0000
-- **Score:** 6.4
-- **Razones:** keyword_hits:ai, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/
-
-Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at&#8230;
-
----
-
-### 19. The Download: Teaching robots to move and the AI clone economy
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Tue, 15 Dec 2026 13:10:00 +0000
-- **Score:** 6.4
-- **Razones:** keyword_hits:ai, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/
-
-This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Robotics Today’s robots are&#8230;
-
----
-
-### 20. AI use is accelerating. So is the gap between companies.
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Tue, 15 Dec 2026 06:00:00 GMT
-- **Score:** 13.7
-- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:0d
-- **Enlace:** https://openai.com/index/enterprise-ai-in-2027
-
-Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.
 
 ---
