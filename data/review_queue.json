@@ -3073,6 +3073,31 @@
     ]
   },
   {
+    "id": "f54fd2516e5950b9cdd72685ffdc0bc6e3d3a63d146a85112ad6782f280b0d16",
+    "title": "Introducing OpenAI Voyager",
+    "link": "https://openai.com/index/voyager",
+    "summary": "<p>OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</p>",
+    "published": "Mon, 21 Dec 2026 14:00:00 GMT",
+    "source_name": "OpenAI Blog",
+    "source_url": "https://openai.com/news/rss.xml",
+    "source_type": "rss",
+    "authority_weight": 9,
+    "source_tags": [
+      "ia",
+      "tecnologia",
+      "modelos"
+    ],
+    "domain": "openai.com",
+    "status": "review",
+    "score": 15.7,
+    "reasons": [
+      "keyword_hits:ai,modelo,model,research",
+      "preferred_domain",
+      "authority:9",
+      "recent:0d"
+    ]
+  },
+  {
     "id": "149f5fb0f71d21938c51de7ec55d9e7cb1a4f65dc6f63235c18ce79c1a1ae296",
     "title": "Requests for Research 2.0",
     "link": "https://openai.com/index/requests-for-research-2",
@@ -16195,6 +16220,31 @@
       "preferred_domain",
       "authority:9",
       "recent:1d"
+    ]
+  },
+  {
+    "id": "82bbd11f094472646f4d22988456d7b9b12bcda8ba61fc4833ca4c14b1fdba60",
+    "title": "The next generation of game development",
+    "link": "https://openai.com/index/next-generation-game-development",
+    "summary": "<p>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.</p>",
+    "published": "Mon, 21 Dec 2026 05:44:00 GMT",
+    "source_name": "OpenAI Blog",
+    "source_url": "https://openai.com/news/rss.xml",
+    "source_type": "rss",
+    "authority_weight": 9,
+    "source_tags": [
+      "ia",
+      "tecnologia",
+      "modelos"
+    ],
+    "domain": "openai.com",
+    "status": "review",
+    "score": 13.7,
+    "reasons": [
+      "keyword_hits:ai,modelo,model",
+      "preferred_domain",
+      "authority:9",
+      "recent:0d"
     ]
   },
   {
@@ -33121,6 +33171,31 @@
     "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
     "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
     "published": "Wed, 16 Dec 2026 00:00:00 GMT",
+    "source_name": "OpenAI Blog",
+    "source_url": "https://openai.com/news/rss.xml",
+    "source_type": "rss",
+    "authority_weight": 9,
+    "source_tags": [
+      "ia",
+      "tecnologia",
+      "modelos"
+    ],
+    "domain": "openai.com",
+    "status": "review",
+    "score": 11.7,
+    "reasons": [
+      "keyword_hits:modelo,model",
+      "preferred_domain",
+      "authority:9",
+      "recent:0d"
+    ]
+  },
+  {
+    "id": "a61a081ffa10047209ee675f1f05183bacd9b9778877f019d68a2694044e4fa0",
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "link": "https://openai.com/index/gpt-ada-physics",
+    "summary": "<p>In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.</p>",
+    "published": "Mon, 21 Dec 2026 06:00:00 GMT",
     "source_name": "OpenAI Blog",
     "source_url": "https://openai.com/news/rss.xml",
     "source_type": "rss",
@@ -52271,6 +52346,52 @@
     "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
     "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to power&#8230;",
     "published": "Fri, 18 Dec 2026 10:00:00 +0000",
+    "source_name": "MIT Technology Review",
+    "source_url": "https://www.technologyreview.com/feed/",
+    "source_type": "rss",
+    "authority_weight": 8,
+    "source_tags": [
+      "tecnologia",
+      "innovacion"
+    ],
+    "domain": "www.technologyreview.com",
+    "status": "review",
+    "score": 6.4,
+    "reasons": [
+      "keyword_hits:ai",
+      "authority:8",
+      "recent:0d"
+    ]
+  },
+  {
+    "id": "e4fae1490c4c9d90c96c0032c97961942a85e51fee29f451964f8d8773947727",
+    "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+    "link": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that&#8230;",
+    "published": "Mon, 21 Dec 2026 13:10:00 +0000",
+    "source_name": "MIT Technology Review",
+    "source_url": "https://www.technologyreview.com/feed/",
+    "source_type": "rss",
+    "authority_weight": 8,
+    "source_tags": [
+      "tecnologia",
+      "innovacion"
+    ],
+    "domain": "www.technologyreview.com",
+    "status": "review",
+    "score": 6.4,
+    "reasons": [
+      "keyword_hits:ai",
+      "authority:8",
+      "recent:0d"
+    ]
+  },
+  {
+    "id": "38de6677ca6721d1517682c724b88e2d02cdf28ab5df28953ea247054716e9d4",
+    "title": "The six worst technologies of 2026",
+    "link": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+    "summary": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.  The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than&#8230;",
+    "published": "Mon, 21 Dec 2026 10:00:00 +0000",
     "source_name": "MIT Technology Review",
     "source_url": "https://www.technologyreview.com/feed/",
     "source_type": "rss",

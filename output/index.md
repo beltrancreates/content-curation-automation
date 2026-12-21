@@ -1,10 +1,75 @@
 # Curación de contenidos
 
-_Actualizado: 2026-12-20 12:59 UTC_
+_Actualizado: 2026-12-21 16:30 UTC_
 
 ## Selección priorizada
 
-### 1. From better models to faster inference with Etched
+### 1. The six worst technologies of 2026
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Mon, 21 Dec 2026 10:00:00 +0000
+- **Score:** 6.4
+- **Razones:** keyword_hits:ai, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/
+
+Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.  The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than&#8230;
+
+---
+
+### 2. The Download: AI’s hidden methane problem and our hunt for young innovators
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Mon, 21 Dec 2026 13:10:00 +0000
+- **Score:** 6.4
+- **Razones:** keyword_hits:ai, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/
+
+This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that&#8230;
+
+---
+
+### 3. GPT-Ada helps physicists make progress on decades-old problems
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Mon, 21 Dec 2026 06:00:00 GMT
+- **Score:** 11.7
+- **Razones:** keyword_hits:modelo,model, preferred_domain, authority:9, recent:0d
+- **Enlace:** https://openai.com/index/gpt-ada-physics
+
+<p>In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.</p>
+
+---
+
+### 4. The next generation of game development
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Mon, 21 Dec 2026 05:44:00 GMT
+- **Score:** 13.7
+- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:0d
+- **Enlace:** https://openai.com/index/next-generation-game-development
+
+<p>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.</p>
+
+---
+
+### 5. Introducing OpenAI Voyager
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Mon, 21 Dec 2026 14:00:00 GMT
+- **Score:** 15.7
+- **Razones:** keyword_hits:ai,modelo,model,research, preferred_domain, authority:9, recent:0d
+- **Enlace:** https://openai.com/index/voyager
+
+<p>OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</p>
+
+---
+
+### 6. From better models to faster inference with Etched
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -17,7 +82,7 @@ _Actualizado: 2026-12-20 12:59 UTC_
 
 ---
 
-### 2. Qodo reviews code 1.5x as fast with 50% fewer tokens
+### 7. Qodo reviews code 1.5x as fast with 50% fewer tokens
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -30,7 +95,7 @@ _Actualizado: 2026-12-20 12:59 UTC_
 
 ---
 
-### 3. How a small wealth firm puts ChatGPT, Codex, and dots to work
+### 8. How a small wealth firm puts ChatGPT, Codex, and dots to work
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -43,7 +108,7 @@ _Actualizado: 2026-12-20 12:59 UTC_
 
 ---
 
-### 4. Introducing GPT-Live-1.2 with full-duplex video
+### 9. Introducing GPT-Live-1.2 with full-duplex video
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -56,7 +121,7 @@ _Actualizado: 2026-12-20 12:59 UTC_
 
 ---
 
-### 5. How we built Intelligent UI in ChatGPT
+### 10. How we built Intelligent UI in ChatGPT
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -69,7 +134,7 @@ _Actualizado: 2026-12-20 12:59 UTC_
 
 ---
 
-### 6. Market beyond your means
+### 11. Market beyond your means
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -82,7 +147,7 @@ _Actualizado: 2026-12-20 12:59 UTC_
 
 ---
 
-### 7. Staying in the loop: Measuring human oversight of agent-mediated AI research
+### 12. Staying in the loop: Measuring human oversight of agent-mediated AI research
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -95,7 +160,7 @@ _Actualizado: 2026-12-20 12:59 UTC_
 
 ---
 
-### 8. The shocking methane math of the data center boom
+### 13. The shocking methane math of the data center boom
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -108,7 +173,7 @@ In the race to secure AI computing power, some of the biggest tech companies are
 
 ---
 
-### 9. Why people aren’t always onboard with longevity research
+### 14. Why people aren’t always onboard with longevity research
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -121,7 +186,7 @@ Picture the scene: A woman becomes acutely aware of the toll that aging is takin
 
 ---
 
-### 10. The Download: Changing Hollywood’s longevity narrative
+### 15. The Download: Changing Hollywood’s longevity narrative
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -134,7 +199,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 11. Global post-election report
+### 16. Global post-election report
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -147,7 +212,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 12. These 10 charts show what changed in AI in 2026
+### 17. These 10 charts show what changed in AI in 2026
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -160,7 +225,7 @@ It’s been a crazy year for AI.&#160; The technology is being used to launch ma
 
 ---
 
-### 13. The Download: AI’s year in 10 charts and China’s grip on rare earths
+### 18. The Download: AI’s year in 10 charts and China’s grip on rare earths
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -173,7 +238,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 14. Why is the world so worried about China’s control of rare earths?
+### 19. Why is the world so worried about China’s control of rare earths?
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -186,7 +251,7 @@ Leaders from the world’s largest economies met this week at the G20 summit, wh
 
 ---
 
-### 15. PerfectTed is making AI everyone’s advantage
+### 20. PerfectTed is making AI everyone’s advantage
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -196,70 +261,5 @@ Leaders from the world’s largest economies met this week at the G20 summit, wh
 - **Enlace:** https://openai.com/business/customer-stories/perfectted
 
 <p>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.</p>
-
----
-
-### 16. Introducing AI @ Work
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Wed, 16 Dec 2026 10:00:00 +0000
-- **Score:** 6.4
-- **Razones:** keyword_hits:ai, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/
-
-For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is having&#8230;
-
----
-
-### 17. Modernizing enterprise infrastructure for AI
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Wed, 16 Dec 2026 13:30:00 +0000
-- **Score:** 6.4
-- **Razones:** keyword_hits:ai, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/
-
-For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping&#8230;
-
----
-
-### 18. The Download: The internet’s bot takeover and introducing AI @ Work
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Wed, 16 Dec 2026 14:10:00 +0000
-- **Score:** 6.4
-- **Razones:** keyword_hits:ai, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/
-
-This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confirms it.&#160; The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because&#8230;
-
----
-
-### 19. Making data security an advantage in the AI era
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Wed, 16 Dec 2026 13:00:00 +0000
-- **Score:** 10.4
-- **Razones:** keyword_hits:artificial intelligence,ai,model, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/
-
-From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.&#8230;
-
----
-
-### 20. How Brex is testing Daybreak to speed up security reviews
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Wed, 16 Dec 2026 00:00:00 GMT
-- **Score:** 11.7
-- **Razones:** keyword_hits:modelo,model, preferred_domain, authority:9, recent:0d
-- **Enlace:** https://openai.com/business/customer-stories/brex-daybreak-security-reviews
-
-Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.
 
 ---
