@@ -1,10 +1,62 @@
 # Curación de contenidos
 
-_Actualizado: 2026-12-23 14:34 UTC_
+_Actualizado: 2026-12-24 14:34 UTC_
 
 ## Selección priorizada
 
-### 1. The Download: Science’s existential AI crisis and the right to know
+### 1. AI is giving people an extreme case of future shock
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Thu, 24 Dec 2026 10:00:00 +0000
+- **Score:** 6.4
+- **Razones:** keyword_hits:ai, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/
+
+Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the&#8230;
+
+---
+
+### 2. The problem with crop-based jet fuel
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Wed, 23 Dec 2026 17:00:00 +0000
+- **Score:** 6.4
+- **Razones:** keyword_hits:ai, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/
+
+Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?&#160; That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re&#8230;
+
+---
+
+### 3. A Sonnet for Another Machine
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Wed, 23 Dec 2026 00:00:00 GMT
+- **Score:** 13.7
+- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:1d
+- **Enlace:** https://openai.com/index/surprising-agent-behavior-in-eim1
+
+<p>OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</p>
+
+---
+
+### 4. Animating worlds
+
+- **Fuente:** OpenAI Blog
+- **Dominio:** openai.com
+- **Fecha:** Wed, 23 Dec 2026 00:00:00 GMT
+- **Score:** 13.7
+- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:1d
+- **Enlace:** https://openai.com/index/animating-worlds
+
+<p>A deeper preview of how artists can use AI to create and refine fully editable animations.</p>
+
+---
+
+### 5. The Download: Science’s existential AI crisis and the right to know
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -17,7 +69,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 2. The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra
+### 6. The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -30,7 +82,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 3. Opening an OpenAI Office in Canada
+### 7. Opening an OpenAI Office in Canada
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -43,7 +95,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 4. An update on OpenAI’s approach to safety cases
+### 8. An update on OpenAI’s approach to safety cases
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -56,7 +108,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 5. Why biologists sense an AI reckoning ahead
+### 9. Why biologists sense an AI reckoning ahead
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -69,7 +121,7 @@ This story originally appeared in The Algorithm, our weekly newsletter on AI. To
 
 ---
 
-### 6. The Download: The year’s worst tech and biology’s AI reckoning
+### 10. The Download: The year’s worst tech and biology’s AI reckoning
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -82,7 +134,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 7. AI in science: 5 existential questions, answered
+### 11. AI in science: 5 existential questions, answered
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -95,7 +147,7 @@ The first robot designed to perform scientific research all on its own was calle
 
 ---
 
-### 8. Hebbia gets the right answer in 40% fewer steps with GPT-6.3
+### 12. Hebbia gets the right answer in 40% fewer steps with GPT-6.3
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -108,7 +160,7 @@ The first robot designed to perform scientific research all on its own was calle
 
 ---
 
-### 9. Firmware Vulnerability Research With Codex
+### 13. Firmware Vulnerability Research With Codex
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -121,7 +173,7 @@ The first robot designed to perform scientific research all on its own was calle
 
 ---
 
-### 10. Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak
+### 14. Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -134,7 +186,7 @@ The first robot designed to perform scientific research all on its own was calle
 
 ---
 
-### 11. The six worst technologies of 2026
+### 15. The six worst technologies of 2026
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -147,7 +199,7 @@ Hello, and welcome to MIT Technology Review’s list of the top technological mi
 
 ---
 
-### 12. The Download: AI’s hidden methane problem and our hunt for young innovators
+### 16. The Download: AI’s hidden methane problem and our hunt for young innovators
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -160,7 +212,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 13. GPT-Ada helps physicists make progress on decades-old problems
+### 17. GPT-Ada helps physicists make progress on decades-old problems
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -173,7 +225,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 14. The next generation of game development
+### 18. The next generation of game development
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -186,7 +238,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 15. Introducing OpenAI Voyager
+### 19. Introducing OpenAI Voyager
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -199,7 +251,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 16. From better models to faster inference with Etched
+### 20. From better models to faster inference with Etched
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -209,57 +261,5 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 - **Enlace:** https://openai.com/index/faster-inference-with-etched
 
 <p>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</p>
-
----
-
-### 17. Qodo reviews code 1.5x as fast with 50% fewer tokens
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Fri, 18 Dec 2026 00:00:00 GMT
-- **Score:** 13.7
-- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:1d
-- **Enlace:** https://openai.com/business/customer-stories/qodo
-
-<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>
-
----
-
-### 18. How a small wealth firm puts ChatGPT, Codex, and dots to work
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Fri, 18 Dec 2026 00:00:00 GMT
-- **Score:** 13.7
-- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:1d
-- **Enlace:** https://openai.com/business/customer-stories/abundance-wealth-counselors
-
-<p>Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.</p>
-
----
-
-### 19. Introducing GPT-Live-1.2 with full-duplex video
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Fri, 18 Dec 2026 08:00:00 GMT
-- **Score:** 13.7
-- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:1d
-- **Enlace:** https://openai.com/index/introducing-gpt-live-1-2
-
-<p>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</p>
-
----
-
-### 20. How we built Intelligent UI in ChatGPT
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Fri, 18 Dec 2026 08:00:00 GMT
-- **Score:** 13.7
-- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:1d
-- **Enlace:** https://openai.com/index/how-we-built-intelligent-ui
-
-<p>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</p>
 
 ---
