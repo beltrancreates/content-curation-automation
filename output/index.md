@@ -1,10 +1,23 @@
 # Curación de contenidos
 
-_Actualizado: 2026-12-24 14:34 UTC_
+_Actualizado: 2026-12-25 14:28 UTC_
 
 ## Selección priorizada
 
-### 1. AI is giving people an extreme case of future shock
+### 1. Tiny trackers are unlocking the lives of insects
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Fri, 25 Dec 2026 10:00:00 +0000
+- **Score:** 6.4
+- **Razones:** keyword_hits:ai, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/
+
+In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,&#8230;
+
+---
+
+### 2. AI is giving people an extreme case of future shock
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -17,7 +30,7 @@ Last August, Louis Hyman, a professor of history at Johns Hopkins University, wa
 
 ---
 
-### 2. The problem with crop-based jet fuel
+### 3. The problem with crop-based jet fuel
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -30,7 +43,7 @@ Jet fuel prices have basically doubled over the past year. Wouldn’t it be grea
 
 ---
 
-### 3. A Sonnet for Another Machine
+### 4. A Sonnet for Another Machine
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -43,7 +56,7 @@ Jet fuel prices have basically doubled over the past year. Wouldn’t it be grea
 
 ---
 
-### 4. Animating worlds
+### 5. Animating worlds
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -56,7 +69,7 @@ Jet fuel prices have basically doubled over the past year. Wouldn’t it be grea
 
 ---
 
-### 5. The Download: Science’s existential AI crisis and the right to know
+### 6. The Download: Science’s existential AI crisis and the right to know
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -69,7 +82,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 6. The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra
+### 7. The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -82,7 +95,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 7. Opening an OpenAI Office in Canada
+### 8. Opening an OpenAI Office in Canada
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -95,7 +108,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 8. An update on OpenAI’s approach to safety cases
+### 9. An update on OpenAI’s approach to safety cases
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -108,7 +121,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 9. Why biologists sense an AI reckoning ahead
+### 10. Why biologists sense an AI reckoning ahead
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -121,7 +134,7 @@ This story originally appeared in The Algorithm, our weekly newsletter on AI. To
 
 ---
 
-### 10. The Download: The year’s worst tech and biology’s AI reckoning
+### 11. The Download: The year’s worst tech and biology’s AI reckoning
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -134,7 +147,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 11. AI in science: 5 existential questions, answered
+### 12. AI in science: 5 existential questions, answered
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -147,7 +160,7 @@ The first robot designed to perform scientific research all on its own was calle
 
 ---
 
-### 12. Hebbia gets the right answer in 40% fewer steps with GPT-6.3
+### 13. Hebbia gets the right answer in 40% fewer steps with GPT-6.3
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -160,7 +173,7 @@ The first robot designed to perform scientific research all on its own was calle
 
 ---
 
-### 13. Firmware Vulnerability Research With Codex
+### 14. Firmware Vulnerability Research With Codex
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -173,7 +186,7 @@ The first robot designed to perform scientific research all on its own was calle
 
 ---
 
-### 14. Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak
+### 15. Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -186,7 +199,7 @@ The first robot designed to perform scientific research all on its own was calle
 
 ---
 
-### 15. The six worst technologies of 2026
+### 16. The six worst technologies of 2026
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -199,7 +212,7 @@ Hello, and welcome to MIT Technology Review’s list of the top technological mi
 
 ---
 
-### 16. The Download: AI’s hidden methane problem and our hunt for young innovators
+### 17. The Download: AI’s hidden methane problem and our hunt for young innovators
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -212,7 +225,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 17. GPT-Ada helps physicists make progress on decades-old problems
+### 18. GPT-Ada helps physicists make progress on decades-old problems
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -225,7 +238,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 18. The next generation of game development
+### 19. The next generation of game development
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -238,7 +251,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 19. Introducing OpenAI Voyager
+### 20. Introducing OpenAI Voyager
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -248,18 +261,5 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 - **Enlace:** https://openai.com/index/voyager
 
 <p>OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</p>
-
----
-
-### 20. From better models to faster inference with Etched
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Fri, 18 Dec 2026 00:00:00 GMT
-- **Score:** 13.7
-- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:1d
-- **Enlace:** https://openai.com/index/faster-inference-with-etched
-
-<p>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</p>
 
 ---
