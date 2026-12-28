@@ -1,10 +1,23 @@
 # Curación de contenidos
 
-_Actualizado: 2026-12-27 14:09 UTC_
+_Actualizado: 2026-12-28 17:26 UTC_
 
 ## Selección priorizada
 
-### 1. Tiny trackers are unlocking the lives of insects
+### 1. This invisible light could make indoor air safer
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Mon, 28 Dec 2026 10:00:00 +0000
+- **Score:** 6.4
+- **Razones:** keyword_hits:ai, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/
+
+Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called&#8230;
+
+---
+
+### 2. Tiny trackers are unlocking the lives of insects
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -17,7 +30,7 @@ In an app on his phone, Jaret Daniels could see the line of small blue dots head
 
 ---
 
-### 2. AI is giving people an extreme case of future shock
+### 3. AI is giving people an extreme case of future shock
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -30,7 +43,7 @@ Last August, Louis Hyman, a professor of history at Johns Hopkins University, wa
 
 ---
 
-### 3. The problem with crop-based jet fuel
+### 4. The problem with crop-based jet fuel
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -43,7 +56,7 @@ Jet fuel prices have basically doubled over the past year. Wouldn’t it be grea
 
 ---
 
-### 4. A Sonnet for Another Machine
+### 5. A Sonnet for Another Machine
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -56,7 +69,7 @@ Jet fuel prices have basically doubled over the past year. Wouldn’t it be grea
 
 ---
 
-### 5. Animating worlds
+### 6. Animating worlds
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -69,7 +82,7 @@ Jet fuel prices have basically doubled over the past year. Wouldn’t it be grea
 
 ---
 
-### 6. The Download: Science’s existential AI crisis and the right to know
+### 7. The Download: Science’s existential AI crisis and the right to know
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -82,7 +95,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 7. The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra
+### 8. The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -95,7 +108,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 8. Opening an OpenAI Office in Canada
+### 9. Opening an OpenAI Office in Canada
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -108,7 +121,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 9. An update on OpenAI’s approach to safety cases
+### 10. An update on OpenAI’s approach to safety cases
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -121,7 +134,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 10. Why biologists sense an AI reckoning ahead
+### 11. Why biologists sense an AI reckoning ahead
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -134,7 +147,7 @@ This story originally appeared in The Algorithm, our weekly newsletter on AI. To
 
 ---
 
-### 11. The Download: The year’s worst tech and biology’s AI reckoning
+### 12. The Download: The year’s worst tech and biology’s AI reckoning
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -147,7 +160,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 12. AI in science: 5 existential questions, answered
+### 13. AI in science: 5 existential questions, answered
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -160,7 +173,7 @@ The first robot designed to perform scientific research all on its own was calle
 
 ---
 
-### 13. Hebbia gets the right answer in 40% fewer steps with GPT-6.3
+### 14. Hebbia gets the right answer in 40% fewer steps with GPT-6.3
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -173,7 +186,7 @@ The first robot designed to perform scientific research all on its own was calle
 
 ---
 
-### 14. Firmware Vulnerability Research With Codex
+### 15. Firmware Vulnerability Research With Codex
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -186,7 +199,7 @@ The first robot designed to perform scientific research all on its own was calle
 
 ---
 
-### 15. Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak
+### 16. Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -199,7 +212,7 @@ The first robot designed to perform scientific research all on its own was calle
 
 ---
 
-### 16. The six worst technologies of 2026
+### 17. The six worst technologies of 2026
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -212,7 +225,7 @@ Hello, and welcome to MIT Technology Review’s list of the top technological mi
 
 ---
 
-### 17. The Download: AI’s hidden methane problem and our hunt for young innovators
+### 18. The Download: AI’s hidden methane problem and our hunt for young innovators
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -225,7 +238,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 18. GPT-Ada helps physicists make progress on decades-old problems
+### 19. GPT-Ada helps physicists make progress on decades-old problems
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -238,7 +251,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 19. The next generation of game development
+### 20. The next generation of game development
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -248,18 +261,5 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 - **Enlace:** https://openai.com/index/next-generation-game-development
 
 <p>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.</p>
-
----
-
-### 20. Introducing OpenAI Voyager
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Mon, 21 Dec 2026 14:00:00 GMT
-- **Score:** 15.7
-- **Razones:** keyword_hits:ai,modelo,model,research, preferred_domain, authority:9, recent:0d
-- **Enlace:** https://openai.com/index/voyager
-
-<p>OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</p>
 
 ---
