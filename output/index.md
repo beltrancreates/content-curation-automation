@@ -1,10 +1,36 @@
 # Curación de contenidos
 
-_Actualizado: 2026-12-28 17:26 UTC_
+_Actualizado: 2026-12-29 15:33 UTC_
 
 ## Selección priorizada
 
-### 1. This invisible light could make indoor air safer
+### 1. Four predictions for cybersecurity in 2027
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Tue, 29 Dec 2026 10:00:00 +0000
+- **Score:** 6.4
+- **Razones:** keyword_hits:ai, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/
+
+In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,&#8230;
+
+---
+
+### 2. How will we know when we’ve found life beyond Earth?
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Tue, 29 Dec 2026 10:00:00 +0000
+- **Score:** 6.4
+- **Razones:** keyword_hits:ai, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/
+
+MIT Technology Review Explains:&#160;Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extended its sampler arm, and scooped up a&#8230;
+
+---
+
+### 3. This invisible light could make indoor air safer
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -17,7 +43,7 @@ Hitching a ride on a microscopic respiratory particle, an influenza virus ventur
 
 ---
 
-### 2. Tiny trackers are unlocking the lives of insects
+### 4. Tiny trackers are unlocking the lives of insects
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -30,7 +56,7 @@ In an app on his phone, Jaret Daniels could see the line of small blue dots head
 
 ---
 
-### 3. AI is giving people an extreme case of future shock
+### 5. AI is giving people an extreme case of future shock
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -43,7 +69,7 @@ Last August, Louis Hyman, a professor of history at Johns Hopkins University, wa
 
 ---
 
-### 4. The problem with crop-based jet fuel
+### 6. The problem with crop-based jet fuel
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -56,7 +82,7 @@ Jet fuel prices have basically doubled over the past year. Wouldn’t it be grea
 
 ---
 
-### 5. A Sonnet for Another Machine
+### 7. A Sonnet for Another Machine
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -69,7 +95,7 @@ Jet fuel prices have basically doubled over the past year. Wouldn’t it be grea
 
 ---
 
-### 6. Animating worlds
+### 8. Animating worlds
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -82,7 +108,7 @@ Jet fuel prices have basically doubled over the past year. Wouldn’t it be grea
 
 ---
 
-### 7. The Download: Science’s existential AI crisis and the right to know
+### 9. The Download: Science’s existential AI crisis and the right to know
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -95,7 +121,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 8. The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra
+### 10. The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -108,7 +134,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 9. Opening an OpenAI Office in Canada
+### 11. Opening an OpenAI Office in Canada
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -121,7 +147,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 10. An update on OpenAI’s approach to safety cases
+### 12. An update on OpenAI’s approach to safety cases
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -134,7 +160,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 11. Why biologists sense an AI reckoning ahead
+### 13. Why biologists sense an AI reckoning ahead
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -147,7 +173,7 @@ This story originally appeared in The Algorithm, our weekly newsletter on AI. To
 
 ---
 
-### 12. The Download: The year’s worst tech and biology’s AI reckoning
+### 14. The Download: The year’s worst tech and biology’s AI reckoning
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -160,7 +186,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 13. AI in science: 5 existential questions, answered
+### 15. AI in science: 5 existential questions, answered
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -173,7 +199,7 @@ The first robot designed to perform scientific research all on its own was calle
 
 ---
 
-### 14. Hebbia gets the right answer in 40% fewer steps with GPT-6.3
+### 16. Hebbia gets the right answer in 40% fewer steps with GPT-6.3
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -186,7 +212,7 @@ The first robot designed to perform scientific research all on its own was calle
 
 ---
 
-### 15. Firmware Vulnerability Research With Codex
+### 17. Firmware Vulnerability Research With Codex
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -199,7 +225,7 @@ The first robot designed to perform scientific research all on its own was calle
 
 ---
 
-### 16. Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak
+### 18. Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -212,7 +238,7 @@ The first robot designed to perform scientific research all on its own was calle
 
 ---
 
-### 17. The six worst technologies of 2026
+### 19. The six worst technologies of 2026
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -225,7 +251,7 @@ Hello, and welcome to MIT Technology Review’s list of the top technological mi
 
 ---
 
-### 18. The Download: AI’s hidden methane problem and our hunt for young innovators
+### 20. The Download: AI’s hidden methane problem and our hunt for young innovators
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -235,31 +261,5 @@ Hello, and welcome to MIT Technology Review’s list of the top technological mi
 - **Enlace:** https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/
 
 This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that&#8230;
-
----
-
-### 19. GPT-Ada helps physicists make progress on decades-old problems
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Mon, 21 Dec 2026 06:00:00 GMT
-- **Score:** 11.7
-- **Razones:** keyword_hits:modelo,model, preferred_domain, authority:9, recent:0d
-- **Enlace:** https://openai.com/index/gpt-ada-physics
-
-<p>In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.</p>
-
----
-
-### 20. The next generation of game development
-
-- **Fuente:** OpenAI Blog
-- **Dominio:** openai.com
-- **Fecha:** Mon, 21 Dec 2026 05:44:00 GMT
-- **Score:** 13.7
-- **Razones:** keyword_hits:ai,modelo,model, preferred_domain, authority:9, recent:0d
-- **Enlace:** https://openai.com/index/next-generation-game-development
-
-<p>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.</p>
 
 ---
