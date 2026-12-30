@@ -1,10 +1,23 @@
 # Curación de contenidos
 
-_Actualizado: 2026-12-29 15:33 UTC_
+_Actualizado: 2026-12-30 14:50 UTC_
 
 ## Selección priorizada
 
-### 1. Four predictions for cybersecurity in 2027
+### 1. Job titles of the future: Neural implant trainer
+
+- **Fuente:** MIT Technology Review
+- **Dominio:** www.technologyreview.com
+- **Fecha:** Wed, 30 Dec 2026 10:00:00 +0000
+- **Score:** 6.4
+- **Razones:** keyword_hits:ai, authority:8, recent:0d
+- **Enlace:** https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/
+
+One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body could no&#8230;
+
+---
+
+### 2. Four predictions for cybersecurity in 2027
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -17,7 +30,7 @@ In the final stretch of 2026, it seemed like every day brought news of another o
 
 ---
 
-### 2. How will we know when we’ve found life beyond Earth?
+### 3. How will we know when we’ve found life beyond Earth?
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -30,7 +43,7 @@ MIT Technology Review Explains:&#160;Let our writers untangle the complex, messy
 
 ---
 
-### 3. This invisible light could make indoor air safer
+### 4. This invisible light could make indoor air safer
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -43,7 +56,7 @@ Hitching a ride on a microscopic respiratory particle, an influenza virus ventur
 
 ---
 
-### 4. Tiny trackers are unlocking the lives of insects
+### 5. Tiny trackers are unlocking the lives of insects
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -56,7 +69,7 @@ In an app on his phone, Jaret Daniels could see the line of small blue dots head
 
 ---
 
-### 5. AI is giving people an extreme case of future shock
+### 6. AI is giving people an extreme case of future shock
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -69,7 +82,7 @@ Last August, Louis Hyman, a professor of history at Johns Hopkins University, wa
 
 ---
 
-### 6. The problem with crop-based jet fuel
+### 7. The problem with crop-based jet fuel
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -82,7 +95,7 @@ Jet fuel prices have basically doubled over the past year. Wouldn’t it be grea
 
 ---
 
-### 7. A Sonnet for Another Machine
+### 8. A Sonnet for Another Machine
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -95,7 +108,7 @@ Jet fuel prices have basically doubled over the past year. Wouldn’t it be grea
 
 ---
 
-### 8. Animating worlds
+### 9. Animating worlds
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -108,7 +121,7 @@ Jet fuel prices have basically doubled over the past year. Wouldn’t it be grea
 
 ---
 
-### 9. The Download: Science’s existential AI crisis and the right to know
+### 10. The Download: Science’s existential AI crisis and the right to know
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -121,7 +134,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 10. The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra
+### 11. The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -134,7 +147,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 11. Opening an OpenAI Office in Canada
+### 12. Opening an OpenAI Office in Canada
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -147,7 +160,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 12. An update on OpenAI’s approach to safety cases
+### 13. An update on OpenAI’s approach to safety cases
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -160,7 +173,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 13. Why biologists sense an AI reckoning ahead
+### 14. Why biologists sense an AI reckoning ahead
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -173,7 +186,7 @@ This story originally appeared in The Algorithm, our weekly newsletter on AI. To
 
 ---
 
-### 14. The Download: The year’s worst tech and biology’s AI reckoning
+### 15. The Download: The year’s worst tech and biology’s AI reckoning
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -186,7 +199,7 @@ This is today&#8217;s edition of The Download, our weekday newsletter that provi
 
 ---
 
-### 15. AI in science: 5 existential questions, answered
+### 16. AI in science: 5 existential questions, answered
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -199,7 +212,7 @@ The first robot designed to perform scientific research all on its own was calle
 
 ---
 
-### 16. Hebbia gets the right answer in 40% fewer steps with GPT-6.3
+### 17. Hebbia gets the right answer in 40% fewer steps with GPT-6.3
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -212,7 +225,7 @@ The first robot designed to perform scientific research all on its own was calle
 
 ---
 
-### 17. Firmware Vulnerability Research With Codex
+### 18. Firmware Vulnerability Research With Codex
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -225,7 +238,7 @@ The first robot designed to perform scientific research all on its own was calle
 
 ---
 
-### 18. Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak
+### 19. Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak
 
 - **Fuente:** OpenAI Blog
 - **Dominio:** openai.com
@@ -238,7 +251,7 @@ The first robot designed to perform scientific research all on its own was calle
 
 ---
 
-### 19. The six worst technologies of 2026
+### 20. The six worst technologies of 2026
 
 - **Fuente:** MIT Technology Review
 - **Dominio:** www.technologyreview.com
@@ -248,18 +261,5 @@ The first robot designed to perform scientific research all on its own was calle
 - **Enlace:** https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/
 
 Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.  The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than&#8230;
-
----
-
-### 20. The Download: AI’s hidden methane problem and our hunt for young innovators
-
-- **Fuente:** MIT Technology Review
-- **Dominio:** www.technologyreview.com
-- **Fecha:** Mon, 21 Dec 2026 13:10:00 +0000
-- **Score:** 6.4
-- **Razones:** keyword_hits:ai, authority:8, recent:0d
-- **Enlace:** https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/
-
-This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that&#8230;
 
 ---
